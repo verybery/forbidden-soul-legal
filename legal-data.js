@@ -161,15 +161,24 @@
         "3. 보유, 파기 및 법정 보존 기간\n" +
         "- 이용자가 앱 내 설정 > 계정 관리 또는 본 포털의 계정 삭제 요청으로 탈퇴를 신청하면 게임 진행 데이터, UID 및 동의 기록을 지체 없이 파기합니다.\n" +
         "- 관계 법령(전자상거래 등에서의 소비자보호에 관한 법률)에 따라 대금결제 및 재화 공급 기록은 5년, 소비자 불만 및 분쟁처리 기록은 3년간 분리 보존한 뒤 파기합니다.\n\n" +
-        "4. 개인정보 처리위탁 및 국외 이전\n" +
-        "- 수탁자 및 이전 받는 자: Google LLC (Google Play, Google Cloud / Firebase)\n" +
-        "- 이전 국가: 미국 및 Google 글로벌 클라우드 리전\n" +
-        "- 이전 항목 및 방법: 암호화된 UID, 저장 데이터, 결제 검증 토큰을 로그인, 저장, 결제 검증 시 HTTPS 네트워크로 전송\n\n" +
-        "5. 아동 개인정보 보호\n" +
+        "4. 개인정보 처리위탁 및 국외 이전 (개인정보 보호법 제28조의8)\n" +
+        "- 주 서버 저장 위치: 게임 계정 원장 및 저장 데이터는 Google Cloud 서울 리전(asia-northeast3, 대한민국)에 우선 저장·처리됩니다.\n" +
+        "- 이전받는 자 및 연락처: Google LLC (Google Play, Google Cloud / Firebase) | 주소: 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA | 개인정보 문의: https://support.google.com/policies/contact/general_privacy_form\n" +
+        "- 법적 근거: 개인정보 보호법 제28조의8 제1항 제3호 가목 (계약 체결 및 이행을 위한 처리위탁·보관)\n" +
+        "- 이전 국가, 일시 및 방법: 미국 및 Google 글로벌 클라우드 리전 / Google 로그인, 클라우드 저장 동기화, 인앱결제 서버 검증 시 HTTPS(TLS) 암호화 네트워크 전송\n" +
+        "- 이전 항목 및 목적: 암호화된 UID, 저장 데이터, Play 결제 검증 토큰 / 로그인 인증, 데이터 동기화, 결제 검증 및 부정 방지\n" +
+        "- 보유 및 이용 기간: 회원 탈퇴 또는 위탁 계약 종료 시까지 (법정 분리 보존 기간 제외)\n" +
+        "- 거부 방법 및 거부의 효과: 앱 내 설정 > 계정 관리(회원 탈퇴) 또는 {{support_email}} 문의를 통해 국외 이전을 거부·철회할 수 있으며, 이 경우 Google 로그인 기반 클라우드 저장 및 인앱결제 서비스 이용이 제한됩니다.\n\n" +
+        "5. 안전성 확보조치 및 자동 수집 장치(광고 ID·쿠키) 안내\n" +
+        "- 전송 구간 HTTPS(TLS) 암호화, 계정 식별자 서버 비밀키 해시 처리, 최소 권한 서비스 계정(IAM) 접근 통제를 적용합니다.\n" +
+        "- 본 앱은 Android 광고 ID(AD_ID) 및 제3자 광고 추적 SDK를 사용하지 않으며, 본 웹 포털도 별도 광고/추적 쿠키를 설치하지 않습니다.\n\n" +
+        "6. 아동 개인정보 보호\n" +
         "- 한국 개인정보 보호법상 만 14세 미만(미국 COPPA상 만 13세 미만) 아동의 계정 생성 및 개인정보 수집을 제한하며, 본 서비스는 오컬트/생존 공포 장르로 스토어 연령 등급 기준을 따릅니다.\n\n" +
-        "6. 개인정보 보호책임자 및 문의처\n" +
-        "- 성명/직책: {{cpo_name}} ({{cpo_title}})\n" +
-        "- 연락처: {{cpo_contact}} / {{support_phone}}",
+        "7. 개인정보 보호책임자, 문의처 및 권익침해 구제방법\n" +
+        "- 성명/직책: {{cpo_name}} ({{cpo_title}}) | 연락처: {{cpo_contact}} / {{support_phone}}\n" +
+        "- 이용자는 개인정보 열람·정정·삭제·처리정지 및 동의 거부를 요청할 수 있으며, 필수 항목 미동의 시 로그인 및 게임 저장 이용이 제한됩니다.\n" +
+        "- 권익침해 구제 문의: 개인정보 분쟁조정위원회(1833-6972, www.kopico.go.kr), 개인정보침해신고센터(118, privacy.kisa.or.kr), 대검찰청(1301), 경찰청(182)\n\n" +
+        "시행일: 2026년 12월 2일",
       terms_title: "서비스 이용약관",
       terms_lead: "시행 버전: {{terms_version}} | 운영사: {{company_name}} | 사업자등록번호: {{business_registration_no}}",
       terms_body:
@@ -188,7 +197,10 @@
         "3. 피로도 회복(100 다이아) 또는 포토카드 추가 확인(50 다이아) 등 사용/개봉이 완료된 재화는 전자상거래법 제17조에 따라 청약철회가 제한됩니다.\n" +
         "4. 미성년자가 법정대리인 동의 없이 결제한 경우 관계 법령 및 Google Play 절차에 따라 취소할 수 있습니다.\n\n" +
         "제4조 (서비스 변경 및 종료)\n" +
-        "서비스를 영구 종료하는 경우 종료일 최소 30일 전에 공지하며, 관련 법령에 따라 미사용 유료 다이아의 환불 절차를 안내합니다.",
+        "서비스를 영구 종료하는 경우 종료일 최소 30일 전에 공지하며, 관련 법령에 따라 미사용 유료 다이아의 환불 절차를 안내합니다.\n\n" +
+        "제5조 (준거법 및 분쟁 해결)\n" +
+        "본 약관은 대한민국 법령에 따라 해석 및 적용되며, 분쟁이 발생한 경우 민사소송법상 관할 법원에 소를 제기할 수 있습니다.\n\n" +
+        "시행일: 2026년 12월 2일",
       delete_title: "계정 및 데이터 삭제 요청",
       delete_lead: "앱 내부와 외부 웹 양쪽에서 모두 계정 삭제를 지원합니다 (Google Play 계정 삭제 정책 준수).",
       delete_inapp_title: "방법 1: 앱 내 즉시 삭제",
@@ -247,15 +259,16 @@
         "- Gameplay & Ledger Data: Inventory, floor progression, unlocked photocards, paid/free Diamond balance ledger, and legal consent timestamps.\n" +
         "- Purchase Verification Data: Google Play purchase tokens and order IDs (we never receive raw payment card details).\n" +
         "- Support Requests: Your email address and inquiry contents sent to {{support_email}}.\n\n" +
-        "2. How We Use and Process Data\n" +
-        "Information is used strictly to authenticate your account, synchronize cloud saves, verify Google Play transactions, prevent fraud, and respond to support requests. Cloud storage and authentication rely on Google LLC (Google Play, Google Cloud / Firebase) operating in the United States and global regions.\n\n" +
-        "3. Do Not Sell or Share Personal Information (CCPA / US State Privacy Laws)\n" +
-        "We do NOT sell personal information and do NOT share personal information for cross-context behavioral advertising.\n\n" +
+        "2. Purpose, Server Location & Cross-Border Processing\n" +
+        "Information is used strictly to authenticate your account, synchronize cloud saves, verify Google Play transactions, prevent fraud, and respond to support requests. Primary cloud saves and ledgers are hosted on Google Cloud Seoul region (asia-northeast3, Republic of Korea). Authentication and Google Play verification tokens are processed internationally via Google LLC (Google Play, Google Cloud / Firebase; 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; Privacy Contact: https://support.google.com/policies/contact/general_privacy_form) over HTTPS/TLS until account deletion or statutory retention expiry. You may decline cross-border processing by deleting your account in-app or emailing {{support_email}}, in which case Google Sign-In cloud saves and Play Billing cannot be provided.\n\n" +
+        "3. Do Not Sell or Share & No Ad Tracking (AD_ID)\n" +
+        "We do NOT sell personal information, do NOT share personal information for cross-context behavioral advertising, and do NOT use Android Advertising ID (AD_ID) or third-party ad tracking SDKs.\n\n" +
         "4. Children's Privacy (COPPA)\n" +
         "The Service is NOT directed to children under 13 and carries mature survival horror themes. We do not knowingly collect personal information from anyone under 13.\n\n" +
-        "5. Deletion Rights & Retention\n" +
+        "5. Deletion Rights, Security & Retention\n" +
         "You may delete your account immediately in the app (Rooftop Settings > Account) or submit a deletion request on this portal. Upon deletion, gameplay saves, photocards, consents, and UID links are permanently erased; billing verification references may be retained up to 5 years solely where required by tax or fraud-prevention laws.\n" +
-        "- Privacy Contact ({{cpo_name}}): {{cpo_contact}}",
+        "- Privacy Officer ({{cpo_name}}, {{cpo_title}}): {{cpo_contact}} / {{support_phone}}\n\n" +
+        "Effective Date: 2026-12-02",
       terms_title: "Terms of Service (US / Global)",
       terms_lead: "Effective Version: {{terms_version}} | Operator: {{company_name}} | Address: {{business_address}}",
       terms_body:
@@ -269,7 +282,10 @@
         "- Purchases are handled via Google Play Billing. Refunds follow Google Play's Refund Policy and applicable consumer laws. Consumed items (Fatigue Refill 100 Diamonds, 2nd Photocard reveal 50 Diamonds) are final once delivered.\n\n" +
         "4. Disclaimers & Limitation of Liability\n" +
         "TO THE FULLEST EXTENT PERMITTED BY LAW, THE SERVICE IS PROVIDED 'AS IS' AND 'AS AVAILABLE' WITHOUT WARRANTIES OF ANY KIND, AND OPERATOR IS NOT LIABLE FOR INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES. NOTHING HEREIN WAIVES STATUTORY RIGHTS THAT CANNOT BE WAIVED BY LAW.\n\n" +
-        "5. Contact: {{support_email}}",
+        "5. Governing Law & Contact\n" +
+        "Subject to mandatory consumer laws of your residence, these Terms are governed by the laws of the Republic of Korea.\n" +
+        "Contact: {{support_email}} / {{support_phone}}\n\n" +
+        "Effective Date: 2026-12-02",
       delete_title: "Account & Data Deletion Request",
       delete_lead: "Available both inside the app and on this public webpage in accordance with Google Play Data Safety requirements.",
       delete_inapp_title: "Option 1: Delete Directly Inside the App",
@@ -328,11 +344,15 @@
         "- 遊戲歷程：道具庫存、探索進度、已收集寫真卡、付費/免費鑽石帳本與條款同意紀錄。\n" +
         "- 交易驗證：Google Play 內購驗證憑證與訂單識別碼 (不蒐集信用卡卡號)。\n" +
         "- 客服聯絡：寄送至 {{support_email}} 之信箱與詢問內容。\n\n" +
-        "2. 使用目的與跨境傳輸\n" +
-        "資料僅用於身分驗證、雲端進度同步、內購驗證、防作弊與客服回覆。伺服器基礎設施委託 Google LLC (Google Play / Google Cloud / Firebase) 於美國及全球雲端機房處理。\n\n" +
+        "2. 使用目的、主伺服器位置與跨境傳輸說明 (台灣個人資料保護法第21條)\n" +
+        "- 主要存檔與帳務伺服器設於 Google Cloud 首爾區域 (asia-northeast3，大韓民國)。\n" +
+        "- 為執行 Google 登入驗證與 Google Play 內購驗證，系統於登入、存檔同步與付款驗證時將透過 HTTPS (TLS) 加密傳輸經雜湊/加密之識別碼與交易憑證至 Google LLC (美國加州 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA 及全球 Google 雲端區域；隱私聯絡表單：https://support.google.com/policies/contact/general_privacy_form)，並保存至帳號刪除或依法定保存期限屆滿為止。\n" +
+        "- 本應用程式不使用 Android 廣告識別碼 (AD_ID) 或第三方廣告追蹤工具。\n" +
+        "- 您可隨時透過「設定 > 帳號管理」刪除帳號或來信 {{support_email}} 拒絕跨境傳輸與處理；惟拒絕後將無法提供需驗證 Google 帳號之雲端存檔與內購服務。\n\n" +
         "3. 當事人權利與保存期限\n" +
         "依台灣個人資料保護法第3條，您可請求查詢、閱覽、複製、更正或刪除個人資料。透過遊戲內「設定 > 帳號管理」或本網頁提出刪除申請後，遊戲紀錄與帳號識別將立即移除；依法需保存之交易驗證憑證將分離保存 5 年後銷毀。\n\n" +
-        "4. 聯絡窗口 ({{cpo_name}}): {{cpo_contact}} / {{support_phone}}",
+        "4. 聯絡窗口 ({{cpo_name}}，{{cpo_title}}): {{cpo_contact}} / {{support_phone}}\n\n" +
+        "生效日期：2026 年 12 月 2 日",
       terms_title: "線上遊戲服務條款",
       terms_lead: "版本編號：{{terms_version}} | 營運商：{{company_name}} | 登記證號：{{business_registration_no}}",
       terms_body:
@@ -340,13 +360,14 @@
         "本條款規範 {{company_name}} 提供之《禁制 (Forbidden Soul)》遊戲服務權利義務。\n" +
         "- 營運商/代表人：{{company_name}} / {{representative_name}}\n" +
         "- 統一編號/登記證號：{{business_registration_no}}\n" +
-        "- 營業地址：{{business_address}} | 客服信箱：{{support_email}}\n\n" +
+        "- 營業地址：{{business_address}} | 客服信箱：{{support_email}} / {{support_phone}}\n\n" +
         "第2條 (付費與免費鑽石區分及退費規範)\n" +
         "1. 帳號內明確區分「付費購買鑽石」與「免費贈送鑽石」，遊戲內消耗時優先扣除免費鑽石。\n" +
         "2. 透過 Google Play 購買後 7 日內且完全未使用之付費鑽石，得申請退費；已消耗於疲勞度回復 (100 鑽石) 或寫真卡第二張開啟 (50 鑽石) 之商品，一經提供即無法退費。\n" +
         "3. 限制行為能力人應經法定代理人同意後購買。\n\n" +
-        "第3條 (終止營運通知)\n" +
-        "如本服務終止營運，將於終止日至少 30 日前公告，並依定型化契約規定辦理未使用付費鑽石退費。",
+        "第3條 (終止營運通知、準據法與爭議處理)\n" +
+        "如本服務終止營運，將於終止日至少 30 日前公告，並依定型化契約規定辦理未使用付費鑽石退費。除台灣強制性消費者保護規定優先適用外，本條款以大韓民國法律為準據法。\n\n" +
+        "生效日期：2026 年 12 月 2 日",
       delete_title: "帳號與資料刪除申請",
       delete_lead: "提供遊戲內即時刪除與外部網頁申請兩種管道 (符合 Google Play 帳號刪除規範)。",
       delete_inapp_title: "方式 1：於遊戲內立即刪除",
