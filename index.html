@@ -52,7 +52,7 @@
         p.company_name + " / " + p.app_name,
         p.package_name,
         p.representative_name,
-        p.business_registration_no + " / " + p.ecommerce_registration_no,
+        p.ecommerce_registration_no ? (p.business_registration_no + " / " + p.ecommerce_registration_no) : p.business_registration_no,
         p.business_address,
         p.cpo_name + " (" + p.cpo_title + ") / " + p.cpo_contact,
         p.support_email + " / " + p.support_phone

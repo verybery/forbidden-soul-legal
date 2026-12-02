@@ -1,13 +1,13 @@
 (function () {
   "use strict";
 
-  // Replace ecommerce_registration_no once mail-order sales certificate is issued.
+  // Populate ecommerce_registration_no once mail-order sales certificate is issued.
   var OPERATOR_PROFILE = {
     entity_type: "개인사업자 (일반과세자)",
     company_name: "재재랩 (Jejelab)",
     representative_name: "최윤호",
     business_registration_no: "547-25-02378",
-    ecommerce_registration_no: "신고 진행 중 (발급 후 반영)",
+    ecommerce_registration_no: "",
     business_address: "서울특별시 동작구 성대로6마길 10, 402호(상도동, 신동아빌라)",
     support_phone: "050-6552-7714",
     support_email: "hello.jejelab@gmail.com",
@@ -25,7 +25,7 @@
       company_name: "Jejelab",
       representative_name: "Yoonho Choi",
       business_registration_no: "547-25-02378 (KR)",
-      ecommerce_registration_no: "Registration in progress (KR)",
+      ecommerce_registration_no: "",
       business_address: "402, 10 Seongdae-ro 6ma-gil, Dongjak-gu, Seoul, Republic of Korea",
       support_phone: "+82-50-6552-7714",
       support_email: "hello.jejelab@gmail.com",
@@ -38,7 +38,7 @@
       company_name: "Jejelab (재재랩)",
       representative_name: "Yoonho Choi (최윤호)",
       business_registration_no: "547-25-02378 (KR)",
-      ecommerce_registration_no: "電商申報辦理中 (核發後更新)",
+      ecommerce_registration_no: "",
       business_address: "402, 10 Seongdae-ro 6ma-gil, Dongjak-gu, Seoul, Republic of Korea",
       support_phone: "+82-50-6552-7714",
       support_email: "hello.jejelab@gmail.com",
@@ -66,11 +66,13 @@
   function resolvePlaceholders(text, lang) {
     var out = String(text || "");
     var p = getProfile(lang);
+    var ecNo = String(p.ecommerce_registration_no || "").trim();
     var map = {
       "{{company_name}}": p.company_name,
       "{{representative_name}}": p.representative_name,
       "{{business_registration_no}}": p.business_registration_no,
-      "{{ecommerce_registration_no}}": p.ecommerce_registration_no,
+      "{{ecommerce_registration_no}}": ecNo,
+      "{{ecommerce_registration_inline}}": ecNo ? (" | 통신판매업: " + ecNo) : "",
       "{{business_address}}": p.business_address,
       "{{support_phone}}": p.support_phone,
       "{{support_email}}": p.support_email,
@@ -174,7 +176,7 @@
         "제1조 (목적 및 운영사 정보)\n" +
         "본 약관은 {{company_name}}(이하 '운영사')가 제공하는 '금제(Forbidden Soul)'의 이용 조건과 권리/의무를 정합니다.\n" +
         "- 상호/대표자: {{company_name}} / {{representative_name}}\n" +
-        "- 사업자등록번호: {{business_registration_no}} | 통신판매업: {{ecommerce_registration_no}}\n" +
+        "- 사업자등록번호: {{business_registration_no}}{{ecommerce_registration_inline}}\n" +
         "- 사업장 주소: {{business_address}}\n" +
         "- 고객센터: {{support_email}} / {{support_phone}}\n\n" +
         "제2조 (계정 관리 및 이용 제한)\n" +
@@ -211,7 +213,7 @@
         "추출 규칙: 해당 구간(상층부 7종 / 하층부 7종)에서 아직 보유하지 않은 카드가 2장 이상이면 미보유 카드만 후보 풀(N종)에 넣어 균등 비복원 추출로 2장을 뽑습니다. (구간 미보유가 2장 미만이면 전체 미보유, 구간 전체, 전체 풀 순서로 최소 2장 풀 선택)\n" +
         "50 다이아 유료 개봉 시: 1차 무료 카드로 확인된 1장을 제외한 잔여 (N - 1)종이 각각 100 / (N - 1)% 확률로 등장합니다.",
       op_heading: "운영사 및 사업자 정보",
-      op_labels: ["운영사 / 앱", "패키지명", "대표자", "사업자 / 통신판매업", "사업장 주소", "개인정보 보호책임자", "고객센터"],
+      op_labels: ["운영사 / 앱", "패키지명", "대표자", "사업자등록번호", "사업장 주소", "개인정보 보호책임자", "고객센터"],
       ds_heading: "Google Play 데이터 보안 요약",
       ds_head: ["데이터 범주", "수집 항목", "이용 목적", "광고 공유/판매 여부"],
       ds_rows: [
@@ -292,7 +294,7 @@
         "Sampling Rule: From the active tier pool (7 Upper / 7 Lower), if 2+ cards are unowned, 2 unique cards are drawn uniformly without replacement from the unowned pool (N candidates). (If fewer than 2 remain unowned in that tier, fallback uses all unowned, then tier pool, then full pool.)\n" +
         "Paid 50-Diamond Reveal: After revealing Card 1 for free, the hidden 2nd card is drawn uniformly from the remaining (N - 1) candidates, each having an exact probability of 100 / (N - 1)%.",
       op_heading: "Operator Information",
-      op_labels: ["Company / App", "Package Name", "Representative", "Business / E-Commerce Reg.", "Address", "Privacy Officer (CPO)", "Customer Support"],
+      op_labels: ["Company / App", "Package Name", "Representative", "Business Reg. No.", "Address", "Privacy Officer (CPO)", "Customer Support"],
       ds_heading: "Google Play Data Safety Summary",
       ds_head: ["Data Category", "Collected Data", "Purpose", "Shared for Ads / Sold"],
       ds_rows: [
@@ -369,7 +371,7 @@
         "抽取規則：從對應區間卡池 (上層 7 款 / 下層 7 款) 中，若尚未持有卡片達 2 張以上，則僅自未持有候選池 (N 款) 采均等機率不放回抽出 2 張 (不足 2 張時依序改以全區未持有、區間全體、總卡池補足)。\n" +
         "付費 50 鑽石開啟第二張：扣除已免費揭曉之第一張後，於剩餘 (N - 1) 款中每張出現機率皆為 100 / (N - 1)%。",
       op_heading: "營運商與商業登記資訊",
-      op_labels: ["營運商 / 遊戲名稱", "套件名稱", "代表人", "登記證號 / 電商登記", "營業地址", "個資聯絡窗口", "客服聯絡"],
+      op_labels: ["營運商 / 遊戲名稱", "套件名稱", "代表人", "營業登記證號", "營業地址", "個資聯絡窗口", "客服聯絡"],
       ds_heading: "Google Play 資料安全性摘要",
       ds_head: ["資料類別", "蒐集項目", "使用目的", "廣告共享或販售"],
       ds_rows: [
