@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forbidden Soul - Privacy Policy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+  <main class="main-wrap">
+    <section class="hero-block">
+      <span id="badge" class="meta-pill"></span>
+      <h1 id="doc-title"></h1>
+      <p id="doc-lead" class="lead"></p>
+    </section>
+
+    <section class="doc-section">
+      <div id="doc-body" class="doc-body"></div>
+    </section>
+
+    <section class="doc-section">
+      <h2 id="ds-heading">Google Play Data Safety Summary</h2>
+      <table class="info-table" id="ds-table"></table>
+      <a id="del-link" class="btn-primary" href="delete-account.html">Go to Account Deletion</a>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="legal-data.js"></script>
+  <script>
+    (function () {
+      var ctx = window.MM_LEGAL.renderChrome("privacy");
+      var copy = ctx.copy;
+      var r = window.MM_LEGAL.resolve;
+      document.getElementById("badge").textContent = copy.badge;
+      document.getElementById("doc-title").textContent = r(copy.privacy_title);
+      document.getElementById("doc-lead").textContent = r(copy.privacy_lead);
+      document.getElementById("doc-body").textContent = r(copy.privacy_body);
+      document.getElementById("ds-heading").textContent = copy.ds_heading;
+      var thead = "<thead><tr>" + copy.ds_head.map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead>";
+      var tbody = "<tbody>" + copy.ds_rows.map(function (rw) {
+        return "<tr>" + rw.map(function (c) { return "<td>" + c + "</td>"; }).join("") + "</tr>";
+      }).join("") + "</tbody>";
+      document.getElementById("ds-table").innerHTML = thead + tbody;
+      document.getElementById("del-link").href = window.MM_LEGAL.withLang("delete-account.html", ctx.lang);
+      document.getElementById("del-link").textContent = copy.card_delete_title;
+    })();
+  </script>
+</body>
+</html>

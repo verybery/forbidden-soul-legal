@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forbidden Soul - Legal & Privacy Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+  <main class="main-wrap">
+    <section class="hero-block">
+      <span id="badge" class="meta-pill"></span>
+      <h1 id="home-title"></h1>
+      <p id="home-lead" class="lead"></p>
+    </section>
+
+    <section class="bento-grid" id="home-cards"></section>
+
+    <section class="doc-section">
+      <h2 id="op-heading">Operator Information</h2>
+      <table class="info-table" id="op-table"></table>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="legal-data.js"></script>
+  <script>
+    (function () {
+      var ctx = window.MM_LEGAL.renderChrome("home");
+      var copy = ctx.copy;
+      var lang = ctx.lang;
+      var r = window.MM_LEGAL.resolve;
+      var p = window.MM_LEGAL.profile;
+
+      document.getElementById("badge").textContent = copy.badge;
+      document.getElementById("home-title").textContent = r(copy.home_title);
+      document.getElementById("home-lead").textContent = r(copy.home_lead);
+      document.getElementById("op-heading").textContent = copy.op_heading;
+
+      var cards = [
+        { title: copy.card_privacy_title, desc: copy.card_privacy_desc, href: window.MM_LEGAL.withLang("privacy.html", lang) },
+        { title: copy.card_terms_title, desc: copy.card_terms_desc, href: window.MM_LEGAL.withLang("terms.html", lang) },
+        { title: copy.card_delete_title, desc: copy.card_delete_desc, href: window.MM_LEGAL.withLang("delete-account.html", lang) },
+        { title: copy.card_prob_title, desc: copy.card_prob_desc, href: window.MM_LEGAL.withLang("probability.html", lang) }
+      ];
+      document.getElementById("home-cards").innerHTML = cards.map(function (c) {
+        return '<article class="card"><div><h3>' + r(c.title) + '</h3><p>' + r(c.desc) + '</p></div><div><a class="btn-secondary" href="' + c.href + '">' + copy.open_btn + "</a></div></article>";
+      }).join("");
+
+      var lbls = copy.op_labels;
+      var vals = [
+        p.company_name + " / " + p.app_name,
+        p.package_name,
+        p.representative_name,
+        p.business_registration_no + " / " + p.ecommerce_registration_no,
+        p.business_address,
+        p.cpo_name + " (" + p.cpo_title + ") / " + p.cpo_contact,
+        p.support_email + " / " + p.support_phone
+      ];
+      document.getElementById("op-table").innerHTML = "<tbody>" + lbls.map(function (lbl, idx) {
+        return "<tr><th>" + lbl + "</th><td>" + vals[idx] + "</td></tr>";
+      }).join("") + "</tbody>";
+    })();
+  </script>
+</body>
+</html>

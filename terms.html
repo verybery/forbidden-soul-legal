@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forbidden Soul - Terms of Service</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+  <main class="main-wrap">
+    <section class="hero-block">
+      <span id="badge" class="meta-pill"></span>
+      <h1 id="doc-title"></h1>
+      <p id="doc-lead" class="lead"></p>
+    </section>
+    <section class="doc-section">
+      <div id="doc-body" class="doc-body"></div>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="legal-data.js"></script>
+  <script>
+    (function () {
+      var ctx = window.MM_LEGAL.renderChrome("terms");
+      var copy = ctx.copy;
+      var r = window.MM_LEGAL.resolve;
+      document.getElementById("badge").textContent = copy.badge;
+      document.getElementById("doc-title").textContent = r(copy.terms_title);
+      document.getElementById("doc-lead").textContent = r(copy.terms_lead);
+      document.getElementById("doc-body").textContent = r(copy.terms_body);
+    })();
+  </script>
+</body>
+</html>

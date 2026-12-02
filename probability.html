@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forbidden Soul - Photocard Probability Disclosure</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+  <main class="main-wrap">
+    <section class="hero-block">
+      <span id="badge" class="meta-pill"></span>
+      <h1 id="prob-title"></h1>
+      <p id="prob-lead" class="lead"></p>
+    </section>
+
+    <section class="doc-section">
+      <div id="prob-summary" class="doc-body"></div>
+    </section>
+
+    <section class="doc-section">
+      <h2 id="upper-heading">Upper Floors Pool (62F-45F / 7 Cards)</h2>
+      <table class="info-table" id="upper-table"></table>
+      <h2 id="lower-heading">Lower Floors Pool (34F-2F / 7 Cards)</h2>
+      <table class="info-table" id="lower-table"></table>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="legal-data.js"></script>
+  <script>
+    (function () {
+      var ctx = window.MM_LEGAL.renderChrome("prob");
+      var copy = ctx.copy;
+      var pools = window.MM_LEGAL.pools;
+
+      document.getElementById("badge").textContent = copy.badge;
+      document.getElementById("prob-title").textContent = copy.prob_title;
+      document.getElementById("prob-lead").textContent = copy.prob_lead;
+      document.getElementById("prob-summary").textContent = copy.prob_rule_summary;
+      document.getElementById("upper-heading").textContent = copy.prob_upper_heading;
+      document.getElementById("lower-heading").textContent = copy.prob_lower_heading;
+
+      function renderPoolTable(targetId, list) {
+        var n = list.length;
+        var slotPct = (100 / n).toFixed(2) + "%";
+        var pairPct = (200 / n).toFixed(2) + "%";
+        var secondPct = (100 / (n - 1)).toFixed(2) + "%";
+        var head = "<thead><tr>" + copy.prob_table_head.map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead>";
+        var body = "<tbody>" + list.map(function (c) {
+          return "<tr><td><code>" + c.id + "</code></td><td>" + c.character + "</td><td>" + c.skin_title + "</td><td>" + slotPct + "</td><td>" + pairPct + "</td><td><strong>" + secondPct + "</strong></td></tr>";
+        }).join("") + "</tbody>";
+        document.getElementById(targetId).innerHTML = head + body;
+      }
+
+      renderPoolTable("upper-table", pools.upper);
+      renderPoolTable("lower-table", pools.lower);
+    })();
+  </script>
+</body>
+</html>
