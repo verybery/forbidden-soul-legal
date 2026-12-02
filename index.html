@@ -30,7 +30,7 @@
       var copy = ctx.copy;
       var lang = ctx.lang;
       var r = window.MM_LEGAL.resolve;
-      var p = window.MM_LEGAL.profile;
+      var p = window.MM_LEGAL.getProfile(lang);
 
       document.getElementById("badge").textContent = copy.badge;
       document.getElementById("home-title").textContent = r(copy.home_title);

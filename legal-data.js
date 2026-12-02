@@ -1,39 +1,85 @@
 (function () {
   "use strict";
 
-  // Replace placeholders below after finalizing business registration details.
+  // Replace ecommerce_registration_no once mail-order sales certificate is issued.
   var OPERATOR_PROFILE = {
-    company_name: "Jejelab",
-    representative_name: "[대표자명 기입 / Representative Name]",
-    business_registration_no: "[사업자등록번호 기입 / Business Reg. No.]",
-    ecommerce_registration_no: "[통신판매업 신고번호 기입]",
-    business_address: "[사업장 주소 기입 / Business Address]",
-    support_phone: "[고객센터 연락처 기입]",
+    entity_type: "개인사업자 (일반과세자)",
+    company_name: "재재랩 (Jejelab)",
+    representative_name: "최윤호",
+    business_registration_no: "547-25-02378",
+    ecommerce_registration_no: "신고 진행 중 (발급 후 반영)",
+    business_address: "서울특별시 동작구 성대로6마길 10, 402호(상도동, 신동아빌라)",
+    support_phone: "050-6552-7714",
     support_email: "hello.jejelab@gmail.com",
-    cpo_name: "[개인정보 보호책임자 성명 기입]",
-    cpo_title: "[직책 기입]",
+    cpo_name: "최윤호",
+    cpo_title: "대표",
     cpo_contact: "hello.jejelab@gmail.com",
     app_name: "Forbidden Soul (금제)",
     package_name: "com.jejelab.forbiddensoul",
     terms_version: "2026-12-02-v2"
   };
 
-  function resolvePlaceholders(text) {
+  var OPERATOR_LOCALIZED = {
+    en: {
+      entity_type: "Sole Proprietorship (Republic of Korea)",
+      company_name: "Jejelab",
+      representative_name: "Yoonho Choi",
+      business_registration_no: "547-25-02378 (KR)",
+      ecommerce_registration_no: "Registration in progress (KR)",
+      business_address: "402, 10 Seongdae-ro 6ma-gil, Dongjak-gu, Seoul, Republic of Korea",
+      support_phone: "+82-50-6552-7714",
+      support_email: "hello.jejelab@gmail.com",
+      cpo_name: "Yoonho Choi",
+      cpo_title: "CEO",
+      cpo_contact: "hello.jejelab@gmail.com"
+    },
+    "zh-TW": {
+      entity_type: "個人獨資事業體 (韓國一般課稅事業者)",
+      company_name: "Jejelab (재재랩)",
+      representative_name: "Yoonho Choi (최윤호)",
+      business_registration_no: "547-25-02378 (KR)",
+      ecommerce_registration_no: "電商申報辦理中 (核發後更新)",
+      business_address: "402, 10 Seongdae-ro 6ma-gil, Dongjak-gu, Seoul, Republic of Korea",
+      support_phone: "+82-50-6552-7714",
+      support_email: "hello.jejelab@gmail.com",
+      cpo_name: "Yoonho Choi",
+      cpo_title: "負責人 (CEO)",
+      cpo_contact: "hello.jejelab@gmail.com"
+    }
+  };
+
+  function getProfile(lang) {
+    var activeLang = lang || getLang();
+    var out = {};
+    Object.keys(OPERATOR_PROFILE).forEach(function (k) {
+      out[k] = OPERATOR_PROFILE[k];
+    });
+    var ov = OPERATOR_LOCALIZED[activeLang];
+    if (ov) {
+      Object.keys(ov).forEach(function (k) {
+        out[k] = ov[k];
+      });
+    }
+    return out;
+  }
+
+  function resolvePlaceholders(text, lang) {
     var out = String(text || "");
+    var p = getProfile(lang);
     var map = {
-      "{{company_name}}": OPERATOR_PROFILE.company_name,
-      "{{representative_name}}": OPERATOR_PROFILE.representative_name,
-      "{{business_registration_no}}": OPERATOR_PROFILE.business_registration_no,
-      "{{ecommerce_registration_no}}": OPERATOR_PROFILE.ecommerce_registration_no,
-      "{{business_address}}": OPERATOR_PROFILE.business_address,
-      "{{support_phone}}": OPERATOR_PROFILE.support_phone,
-      "{{support_email}}": OPERATOR_PROFILE.support_email,
-      "{{cpo_name}}": OPERATOR_PROFILE.cpo_name,
-      "{{cpo_title}}": OPERATOR_PROFILE.cpo_title,
-      "{{cpo_contact}}": OPERATOR_PROFILE.cpo_contact,
-      "{{app_name}}": OPERATOR_PROFILE.app_name,
-      "{{package_name}}": OPERATOR_PROFILE.package_name,
-      "{{terms_version}}": OPERATOR_PROFILE.terms_version
+      "{{company_name}}": p.company_name,
+      "{{representative_name}}": p.representative_name,
+      "{{business_registration_no}}": p.business_registration_no,
+      "{{ecommerce_registration_no}}": p.ecommerce_registration_no,
+      "{{business_address}}": p.business_address,
+      "{{support_phone}}": p.support_phone,
+      "{{support_email}}": p.support_email,
+      "{{cpo_name}}": p.cpo_name,
+      "{{cpo_title}}": p.cpo_title,
+      "{{cpo_contact}}": p.cpo_contact,
+      "{{app_name}}": p.app_name,
+      "{{package_name}}": p.package_name,
+      "{{terms_version}}": p.terms_version
     };
     Object.keys(map).forEach(function (k) {
       out = out.split(k).join(map[k]);
@@ -380,11 +426,12 @@
       return '<button type="button" class="' + cls + '" data-lang="' + l.code + '">' + l.label + "</button>";
     }).join("");
 
+    var p = getProfile(lang);
     host.innerHTML =
       '<div class="header-inner">' +
         '<a class="brand" href="' + withLang("index.html", lang) + '">' +
-          '<span class="brand-title">' + OPERATOR_PROFILE.app_name + "</span>" +
-          '<span class="brand-meta">' + OPERATOR_PROFILE.company_name + " / " + OPERATOR_PROFILE.package_name + "</span>" +
+          '<span class="brand-title">' + p.app_name + "</span>" +
+          '<span class="brand-meta">' + p.company_name + " / " + p.package_name + "</span>" +
         "</a>" +
         '<div class="nav-row">' +
           '<nav class="nav-links" aria-label="Legal Navigation">' + navHtml + "</nav>" +
@@ -402,18 +449,20 @@
     });
   }
 
-  function renderFooter() {
+  function renderFooter(lang) {
     var f = document.getElementById("site-footer");
     if (!f) return;
+    var p = getProfile(lang);
     f.innerHTML =
       '<div class="footer-inner">' +
-        "<span>" + OPERATOR_PROFILE.company_name + " | Rep: " + OPERATOR_PROFILE.representative_name + " | Reg: " + OPERATOR_PROFILE.business_registration_no + "</span>" +
-        '<span>Support: <a href="mailto:' + OPERATOR_PROFILE.support_email + '">' + OPERATOR_PROFILE.support_email + "</a> | Ver " + OPERATOR_PROFILE.terms_version + "</span>" +
+        "<span>" + p.company_name + " | Rep: " + p.representative_name + " | Reg: " + p.business_registration_no + "</span>" +
+        '<span>Support: <a href="mailto:' + p.support_email + '">' + p.support_email + "</a> | Ver " + p.terms_version + "</span>" +
       "</div>";
   }
 
   window.MM_LEGAL = {
     profile: OPERATOR_PROFILE,
+    getProfile: getProfile,
     pools: PHOTOCARD_POOLS,
     getLang: getLang,
     withLang: withLang,
@@ -423,7 +472,7 @@
       var lang = getLang();
       document.documentElement.lang = lang;
       renderHeader(activeKey, lang);
-      renderFooter();
+      renderFooter(lang);
       return { lang: lang, copy: LOCALE_CONTENT[lang] || LOCALE_CONTENT.ko };
     }
   };
