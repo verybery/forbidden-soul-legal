@@ -1,13 +1,13 @@
 (function () {
   "use strict";
 
-  // Populate ecommerce_registration_no once mail-order sales certificate is issued.
+  // Mail-order sales certificate issued 2026-12-04 (Dongjak-gu Office).
   var OPERATOR_PROFILE = {
     entity_type: "개인사업자 (일반과세자)",
     company_name: "재재랩 (Jejelab)",
     representative_name: "최윤호",
     business_registration_no: "547-25-02378",
-    ecommerce_registration_no: "",
+    ecommerce_registration_no: "제2026-서울동작-1439호",
     business_address: "서울특별시 동작구 성대로6마길 10, 402호(상도동, 신동아빌라)",
     support_phone: "050-6552-7714",
     support_email: "hello.jejelab@gmail.com",
@@ -25,7 +25,7 @@
       company_name: "Jejelab",
       representative_name: "Yoonho Choi",
       business_registration_no: "547-25-02378 (KR)",
-      ecommerce_registration_no: "",
+      ecommerce_registration_no: "2026-Seoul-Dongjak-1439 (KR)",
       business_address: "402, 10 Seongdae-ro 6ma-gil, Dongjak-gu, Seoul, Republic of Korea",
       support_phone: "+82-50-6552-7714",
       support_email: "hello.jejelab@gmail.com",
@@ -38,7 +38,7 @@
       company_name: "Jejelab (재재랩)",
       representative_name: "Yoonho Choi (최윤호)",
       business_registration_no: "547-25-02378 (KR)",
-      ecommerce_registration_no: "",
+      ecommerce_registration_no: "2026-Seoul-Dongjak-1439 (KR)",
       business_address: "402, 10 Seongdae-ro 6ma-gil, Dongjak-gu, Seoul, Republic of Korea",
       support_phone: "+82-50-6552-7714",
       support_email: "hello.jejelab@gmail.com",
@@ -478,7 +478,7 @@
     var p = getProfile(lang);
     f.innerHTML =
       '<div class="footer-inner">' +
-        "<span>" + p.company_name + " | Rep: " + p.representative_name + " | Reg: " + p.business_registration_no + "</span>" +
+        "<span>" + p.company_name + " | Rep: " + p.representative_name + " | Reg: " + p.business_registration_no + (p.ecommerce_registration_no ? (" / " + p.ecommerce_registration_no) : "") + "</span>" +
         '<span>Support: <a href="mailto:' + p.support_email + '">' + p.support_email + "</a> | Ver " + p.terms_version + "</span>" +
       "</div>";
   }
