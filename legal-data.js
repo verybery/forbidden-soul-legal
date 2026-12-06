@@ -114,24 +114,324 @@
   };
 
   var PHOTOCARD_POOLS = {
-    upper: [
-      { id: "PC_MONICA_RACE", character: "모니카 & 각성 모니카", skin_title: "심야 서킷의 두 그림자" },
-      { id: "PC_MONICA_WHITE", character: "모니카", skin_title: "백색 벨트와 체크무늬 플래그" },
-      { id: "PC_MONICA_MONO", character: "모니카", skin_title: "흑백 인쇄판 : 17호 페이지" },
-      { id: "PC_SENA_SEOUL", character: "세나", skin_title: "남산 야경과 흰 원피스" },
-      { id: "PC_SENA_FASHION", character: "세나", skin_title: "미니멀 스튜디오 : NO.09" },
-      { id: "PC_TRIO_SHADES", character: "모니카 / 유건 / 세나", skin_title: "새벽 02:14 뒷좌석 회동" },
-      { id: "PC_DUO_63", character: "유건 & 세나", skin_title: "금제(禁制) : 63층 전야" }
-    ],
-    lower: [
-      { id: "PC_MONICA_RAIN", character: "각성 모니카", skin_title: "빗속의 적안" },
-      { id: "PC_SENA_GREEN", character: "세나", skin_title: "녹색 렌즈의 관찰자" },
-      { id: "PC_SENA_GOTH", character: "세나", skin_title: "고딕 리본과 흑은 십자가" },
-      { id: "PC_SENA_SHRINE", character: "세나", skin_title: "묵향의 신사 경계" },
-      { id: "PC_KRASHU_SILK", character: "크라슈", skin_title: "사막의 백사포와 금비녀" },
-      { id: "PC_RAN_CUTOUT", character: "란", skin_title: "묵시록의 흑백 실루엣" },
-      { id: "PC_RENAIR_HAT", character: "르네이르", skin_title: "와이드햇과 심야의 광택" }
-    ]
+      "paid_upper": [
+          {
+              "id": "PC_A_02",
+              "character": "모니카 & 각성 모니카",
+              "skin_title": "흑백 잉크 : RX 차고 앞 대면"
+          },
+          {
+              "id": "PC_A_03",
+              "character": "란",
+              "skin_title": "폐허 회랑의 드레스 스나이퍼"
+          },
+          {
+              "id": "PC_A_05",
+              "character": "모니카 & 각성 모니카",
+              "skin_title": "로즈 핑크와 에나멜 교차"
+          },
+          {
+              "id": "PC_A_07",
+              "character": "세나",
+              "skin_title": "흑백 본닛 위의 데님 숏츠"
+          },
+          {
+              "id": "PC_A_10",
+              "character": "세나",
+              "skin_title": "흰 홀터 블라우스와 주름 스커트"
+          },
+          {
+              "id": "PC_A_11",
+              "character": "세나",
+              "skin_title": "스틸레토와 클러치 백 핀업"
+          },
+          {
+              "id": "PC_A_13",
+              "character": "세나",
+              "skin_title": "코발트 스카이 레이싱 아머"
+          },
+          {
+              "id": "PC_A_15",
+              "character": "모니카",
+              "skin_title": "창공을 가르는 은빛 날개 바이저"
+          },
+          {
+              "id": "PC_A_17",
+              "character": "각성 모니카",
+              "skin_title": "호피 크롭탑과 가시 건틀릿"
+          },
+          {
+              "id": "PC_A_19",
+              "character": "세나",
+              "skin_title": "부서진 크리스탈 스튜디오"
+          },
+          {
+              "id": "PC_A_21",
+              "character": "세나",
+              "skin_title": "어깨 너머 세운 강철 도검"
+          },
+          {
+              "id": "PC_A_24",
+              "character": "세나",
+              "skin_title": "남산 붉은 번개와 심야 열차"
+          },
+          {
+              "id": "PC_A_26",
+              "character": "란",
+              "skin_title": "등 뒤의 흑영과 권총"
+          },
+          {
+              "id": "PC_A_27",
+              "character": "세나",
+              "skin_title": "연필 데생 : 드레이프 슬릿 드레스"
+          },
+          {
+              "id": "PC_A_28",
+              "character": "세나",
+              "skin_title": "헬멧 'DIGID'의 밤거리 라이더"
+          },
+          {
+              "id": "PC_A_32",
+              "character": "세나 · 란 · 백무당",
+              "skin_title": "해태와 세 그림자의 계시"
+          },
+          {
+              "id": "PC_A_34",
+              "character": "모니카 & 각성 모니카",
+              "skin_title": "서킷 그리드 : 굉음의 두 그림자"
+          },
+          {
+              "id": "PC_A_35",
+              "character": "모니카 & 각성 모니카",
+              "skin_title": "피트 레인 워크의 황금 벨트"
+          },
+          {
+              "id": "PC_A_36",
+              "character": "모니카 & 각성 모니카",
+              "skin_title": "트윈 패독 아이돌"
+          }
+      ],
+      "paid_lower": [
+          {
+              "id": "PC_A_01",
+              "character": "란",
+              "skin_title": "코발트 포드 안의 흑색 슈트"
+          },
+          {
+              "id": "PC_A_04",
+              "character": "세나",
+              "skin_title": "네온 그린 심야 다이너"
+          },
+          {
+              "id": "PC_A_06",
+              "character": "각성 모니카",
+              "skin_title": "액체 크롬의 광소"
+          },
+          {
+              "id": "PC_A_08",
+              "character": "세나",
+              "skin_title": "서리 문신과 강철 날개 가시"
+          },
+          {
+              "id": "PC_A_09",
+              "character": "세나",
+              "skin_title": "창호지 문살 너머의 검은 겉옷"
+          },
+          {
+              "id": "PC_A_12",
+              "character": "모니카",
+              "skin_title": "은십자가와 스파이크 초커"
+          },
+          {
+              "id": "PC_A_14",
+              "character": "각성 모니카",
+              "skin_title": "분홍 배경의 빈티지 뷰파인더"
+          },
+          {
+              "id": "PC_A_16",
+              "character": "각성 모니카",
+              "skin_title": "전봇대 골목의 설원 늑대"
+          },
+          {
+              "id": "PC_A_18",
+              "character": "세나",
+              "skin_title": "초록 네온 표지 : 금제 화보"
+          },
+          {
+              "id": "PC_A_20",
+              "character": "각성 모니카",
+              "skin_title": "허리의 부적 각인과 양날검"
+          },
+          {
+              "id": "PC_A_22",
+              "character": "란",
+              "skin_title": "꽃비녀와 도수 없는 뿔테 안경"
+          },
+          {
+              "id": "PC_A_23",
+              "character": "세나",
+              "skin_title": "밤하늘 실크스크린 스텐실"
+          },
+          {
+              "id": "PC_A_25",
+              "character": "각성 모니카",
+              "skin_title": "개조 쿠페 T027과 심야 시승"
+          },
+          {
+              "id": "PC_A_29",
+              "character": "세나",
+              "skin_title": "라커룸의 고요한 워밍업"
+          },
+          {
+              "id": "PC_A_30",
+              "character": "세나",
+              "skin_title": "아이돌 스튜디오 백스테이지"
+          },
+          {
+              "id": "PC_A_31",
+              "character": "세나",
+              "skin_title": "윤기 흐르는 흑요석 스터드"
+          },
+          {
+              "id": "PC_A_33",
+              "character": "르네이르",
+              "skin_title": "와이드햇 아래의 심야 귀족"
+          },
+          {
+              "id": "PC_A_37",
+              "character": "란",
+              "skin_title": "묵시록의 흑백 판화 실루엣"
+          }
+      ],
+      "free_upper": [
+          {
+              "id": "PC_B_01",
+              "character": "란",
+              "skin_title": "금빛 여명의 도약"
+          },
+          {
+              "id": "PC_B_04",
+              "character": "란",
+              "skin_title": "내려다보는 백색 와이셔츠"
+          },
+          {
+              "id": "PC_B_05",
+              "character": "란",
+              "skin_title": "메탈릭 미니와 은빛 리볼버"
+          },
+          {
+              "id": "PC_B_07",
+              "character": "란",
+              "skin_title": "줄무늬 수영복과 은빛 장검"
+          },
+          {
+              "id": "PC_B_09",
+              "character": "모니카",
+              "skin_title": "라임 바이저 : 모니카 각인"
+          },
+          {
+              "id": "PC_B_11",
+              "character": "모니카",
+              "skin_title": "월간 서울 케이팝 : 재생 중"
+          },
+          {
+              "id": "PC_B_13",
+              "character": "모니카",
+              "skin_title": "안녕 서울 : 종이 포스터 94"
+          },
+          {
+              "id": "PC_B_15",
+              "character": "모니카",
+              "skin_title": "화면 기록 20 : 모니카 탄생"
+          },
+          {
+              "id": "PC_B_17",
+              "character": "세나 · 모니카 · 란",
+              "skin_title": "시선교차 : 세 갈래 전야"
+          },
+          {
+              "id": "PC_B_18",
+              "character": "세나 · 모니카",
+              "skin_title": "지하 클럽의 연기와 위스키"
+          },
+          {
+              "id": "PC_B_20",
+              "character": "세나",
+              "skin_title": "세나의 재생기 : 심야 05:01"
+          },
+          {
+              "id": "PC_B_21",
+              "character": "세나",
+              "skin_title": "한강 야경과 심야 콕핏"
+          },
+          {
+              "id": "PC_B_23",
+              "character": "유건",
+              "skin_title": "남산이 보이는 화이트 라운지"
+          }
+      ],
+      "free_lower": [
+          {
+              "id": "PC_B_02",
+              "character": "란",
+              "skin_title": "라임 틴트와 은빛 코트"
+          },
+          {
+              "id": "PC_B_03",
+              "character": "란",
+              "skin_title": "진홍빛 홀터넥과 5연발 실린더"
+          },
+          {
+              "id": "PC_B_06",
+              "character": "란",
+              "skin_title": "크리스탈 초커 너머의 시선"
+          },
+          {
+              "id": "PC_B_08",
+              "character": "모니카 & 각성 모니카",
+              "skin_title": "은하철도 바이저의 두 성녀"
+          },
+          {
+              "id": "PC_B_10",
+              "character": "모니카",
+              "skin_title": "백색 뿔과 악마의 꼬리"
+          },
+          {
+              "id": "PC_B_12",
+              "character": "모니카",
+              "skin_title": "실버 스파이크와 펑크 수녀복"
+          },
+          {
+              "id": "PC_B_14",
+              "character": "모니카",
+              "skin_title": "어깨 너머의 오페라 글러브"
+          },
+          {
+              "id": "PC_B_16",
+              "character": "세나",
+              "skin_title": "크롬 흉갑의 무녀"
+          },
+          {
+              "id": "PC_B_19",
+              "character": "세나",
+              "skin_title": "시스루 발레 스커트와 단검"
+          },
+          {
+              "id": "PC_B_22",
+              "character": "유건 & 세나",
+              "skin_title": "GS25 골목길의 형광 스포츠카"
+          },
+          {
+              "id": "PC_B_24",
+              "character": "유건 & 세나",
+              "skin_title": "을지전기 빗속의 '질주'"
+          },
+          {
+              "id": "PC_B_25",
+              "character": "크라슈",
+              "skin_title": "푸른 달빛 아래 은빛 송곳니"
+          }
+      ]
   };
 
   var LOCALE_CONTENT = {
@@ -146,7 +446,7 @@
       card_delete_title: "계정 및 데이터 삭제 요청",
       card_delete_desc: "앱을 삭제한 뒤에도 웹에서 직접 계정 삭제와 개인정보 파기를 요청할 수 있는 공식 경로입니다.",
       card_prob_title: "포토카드 확률형 요소 고지 (%)",
-      card_prob_desc: "상층부(7종)와 하층부(7종) 포토카드 풀 및 50 다이아 추가 개봉 시 개별 확률 산출 방식을 공개합니다.",
+      card_prob_desc: "무료 기록 B(25종)와 유료 시크릿 기록 A(37종) 분리 풀 및 50 다이아 개봉 확률 산출 방식을 공개합니다.",
       open_btn: "문서 열기",
       privacy_title: "개인정보처리방침",
       privacy_lead: "시행 버전: {{terms_version}} | 운영사: {{company_name}} | 패키지: {{package_name}}",
@@ -220,10 +520,10 @@
       form_submit_btn: "메일 앱으로 삭제 요청 생성",
       form_copy_btn: "요청 문구 복사",
       prob_title: "포토카드 확률형 요소 고지 (%)",
-      prob_lead: "매 탐사 시 상층부(62F-45F) 1곳, 하층부(34F-2F) 1-2곳의 포토카드 조우가 배치되며, 1장 무료 확인 후 남은 1장을 50 다이아로 개봉할 수 있습니다.",
+      prob_lead: "매 탐사 시 상층부(62F-45F) 1곳, 하층부(34F-2F) 1-2곳의 포토카드 조우가 배치되며, 좌측은 무료 기록 B, 우측은 시크릿 기록 A(50 다이아)로 분리 추출됩니다.",
       prob_rule_summary:
-        "추출 규칙: 해당 구간(상층부 7종 / 하층부 7종)에서 아직 보유하지 않은 카드가 2장 이상이면 미보유 카드만 후보 풀(N종)에 넣어 균등 비복원 추출로 2장을 뽑습니다. (구간 미보유가 2장 미만이면 전체 미보유, 구간 전체, 전체 풀 순서로 최소 2장 풀 선택)\n" +
-        "50 다이아 유료 개봉 시: 1차 무료 카드로 확인된 1장을 제외한 잔여 (N - 1)종이 각각 100 / (N - 1)% 확률로 등장합니다.",
+        "추출 규칙: 좌측 슬롯(무료 B: 상층 13종 / 하층 12종)과 우측 슬롯(유료 시크릿 A: 상층 19종 / 하층 18종)이 완전 분리되어, 각 풀의 현재 구간 미보유 카드(N종)에서 100 / N% 균등 확률로 1장씩 추출됩니다.\n" +
+        "50 다이아 유료 개봉 대상은 우측 시크릿 기록 A 풀 37종 전용이며, 구간 내 미보유를 모두 수집하면 해당 풀 전체 미보유 -> 구간 전체 순서로 전환됩니다.",
       op_heading: "운영사 및 사업자 정보",
       op_labels: ["운영사 / 앱", "패키지명", "대표자", "사업자등록번호", "사업장 주소", "개인정보 보호책임자", "고객센터"],
       ds_heading: "Google Play 데이터 보안 요약",
@@ -234,9 +534,9 @@
       ],
       ret_heading: "삭제 대상 및 법정 보관 기준",
       del_warn: "계정 삭제 요청이 확인 및 처리되면 게임 진행 기록, 포토카드 수집 이력 및 가상 재화는 복구할 수 없습니다.",
-      prob_upper_heading: "상층부 풀 (62F-45F / 7종)",
-      prob_lower_heading: "하층부 풀 (34F-2F / 7종)",
-      prob_table_head: ["카드 ID", "캐릭터", "스킨 제목", "단일 슬롯 확률", "2장 제시 확률", "2차 유료 개봉 (50 다이아, 잔여 N-1)"]
+      prob_upper_heading: "유료 시크릿 기록 A - 상층부 (62F-45F / 19종, 50 다이아)",
+      prob_lower_heading: "유료 시크릿 기록 A - 하층부 (34F-2F / 18종, 50 다이아)",
+      prob_table_head: ["카드 ID", "구분", "캐릭터", "제목", "개별 확률 (1 / N)"]
     },
     en: {
       badge: "Official Legal & Data Transparency Portal",
@@ -249,7 +549,7 @@
       card_delete_title: "Account & Data Deletion",
       card_delete_desc: "Dedicated web path to request permanent account and cloud data deletion even after uninstalling the app.",
       card_prob_title: "Photocard Drop Odds (%)",
-      card_prob_desc: "Exact uniform sampling pools for Upper (7 cards) and Lower (7 cards) tiers, including 50-Diamond 2nd card reveal odds.",
+      card_prob_desc: "Separated Free Archive B (25 cards) and Paid Secret Archive A (37 cards, 50 Diamonds) uniform drop tables.",
       open_btn: "Open Document",
       privacy_title: "Privacy Policy (US / Global)",
       privacy_lead: "Effective Version: {{terms_version}} | Operator: {{company_name}} | Package: {{package_name}}",
@@ -305,10 +605,10 @@
       form_submit_btn: "Compose Deletion Email",
       form_copy_btn: "Copy Request Text",
       prob_title: "Photocard Drop Odds Disclosure (%)",
-      prob_lead: "Each run places 1 encounter in Upper Floors (62F-45F) and 1-2 in Lower Floors (34F-2F). The 1st card flip is free; unlocking the 2nd face-down card costs 50 Diamonds.",
+      prob_lead: "Each run places 1 encounter in Upper Floors (62F-45F) and 1-2 in Lower Floors (34F-2F). Left slot draws from Free Archive B (0 Diamonds); right slot draws from Secret Archive A (50 Diamonds).",
       prob_rule_summary:
-        "Sampling Rule: From the active tier pool (7 Upper / 7 Lower), if 2+ cards are unowned, 2 unique cards are drawn uniformly without replacement from the unowned pool (N candidates). (If fewer than 2 remain unowned in that tier, fallback uses all unowned, then tier pool, then full pool.)\n" +
-        "Paid 50-Diamond Reveal: After revealing Card 1 for free, the hidden 2nd card is drawn uniformly from the remaining (N - 1) candidates, each having an exact probability of 100 / (N - 1)%.",
+        "Sampling Rule: Free Archive B (13 Upper / 12 Lower) and Paid Secret Archive A (19 Upper / 18 Lower) sample independently. Each slot prioritizes unowned cards in the current tier (N candidates, exact 100 / N% each).\n" +
+        "Only Secret Archive A (37 cards total) uses the 50-Diamond unlock.",
       op_heading: "Operator Information",
       op_labels: ["Company / App", "Package Name", "Representative", "Business Reg. No.", "Address", "Privacy Officer (CPO)", "Customer Support"],
       ds_heading: "Google Play Data Safety Summary",
@@ -319,9 +619,9 @@
       ],
       ret_heading: "Data Handling & Retention Policy",
       del_warn: "Once an account deletion request is verified and executed, game saves, unlocked photocards, and virtual items cannot be recovered.",
-      prob_upper_heading: "Upper Floors Pool (62F-45F / 7 Cards)",
-      prob_lower_heading: "Lower Floors Pool (34F-2F / 7 Cards)",
-      prob_table_head: ["Card ID", "Character", "Title", "Slot Odds (Base)", "2-Card Pair", "2nd Paid Reveal (50 Diamonds, Remaining N-1)"]
+      prob_upper_heading: "Paid Secret Archive A - Upper (62F-45F / 19 Cards, 50 Diamonds)",
+      prob_lower_heading: "Paid Secret Archive A - Lower (34F-2F / 18 Cards, 50 Diamonds)",
+      prob_table_head: ["Card ID", "Pool", "Character", "Title", "Exact Odds (1 / N)"]
     },
     "zh-TW": {
       badge: "官方條款與資料透明公開頁面",
@@ -334,7 +634,7 @@
       card_delete_title: "帳號與個人資料刪除申請",
       card_delete_desc: "即使已解除安裝應用程式，玩家仍可透過此公開網頁提交帳號與雲端資料刪除請求。",
       card_prob_title: "寫真卡抽取機率公告 (%)",
-      card_prob_desc: "公開上層區域 (7款) 與下層區域 (7款) 卡池組成，以及花費 50 鑽石開啟第二張的精確計算方式。",
+      card_prob_desc: "公開免費紀錄 B (25款) 與付費機密紀錄 A (37款，50 鑽石) 分池機率計算方式。",
       open_btn: "閱讀完整條文",
       privacy_title: "隱私權保護政策",
       privacy_lead: "版本編號：{{terms_version}} | 營運商：{{company_name}} | 套件名稱：{{package_name}}",
@@ -387,10 +687,10 @@
       form_submit_btn: "開啟郵件軟體寄送刪除申請",
       form_copy_btn: "複製申請內容",
       prob_title: "寫真卡抽取機率公告 (%)",
-      prob_lead: "每次探索將於上層 (62F-45F) 配置 1 處、下層 (34F-2F) 配置 1-2 處寫真卡遭遇點。第一張免費翻開，第二張需消耗 50 鑽石開啟。",
+      prob_lead: "每次探索於上層 (62F-45F) 配置 1 處、下層 (34F-2F) 配置 1-2 處寫真卡遭遇點。左側抽取免費紀錄 B，右側抽取付費機密紀錄 A (50 鑽石)。",
       prob_rule_summary:
-        "抽取規則：從對應區間卡池 (上層 7 款 / 下層 7 款) 中，若尚未持有卡片達 2 張以上，則僅自未持有候選池 (N 款) 采均等機率不放回抽出 2 張 (不足 2 張時依序改以全區未持有、區間全體、總卡池補足)。\n" +
-        "付費 50 鑽石開啟第二張：扣除已免費揭曉之第一張後，於剩餘 (N - 1) 款中每張出現機率皆為 100 / (N - 1)%。",
+        "抽取規則：免費紀錄 B (上層 13 款 / 下層 12 款) 與機密紀錄 A (上層 19 款 / 下層 18 款) 完全分池，各自優先於當前區間未持有卡片 (N 款) 中以 100 / N% 均等抽出 1 張。\n" +
+        "消耗 50 鑽石僅開啟右側機密紀錄 A。",
       op_heading: "營運商與商業登記資訊",
       op_labels: ["營運商 / 遊戲名稱", "套件名稱", "代表人", "營業登記證號", "營業地址", "個資聯絡窗口", "客服聯絡"],
       ds_heading: "Google Play 資料安全性摘要",
@@ -401,9 +701,9 @@
       ],
       ret_heading: "資料刪除範圍與法定保存原則",
       del_warn: "帳號刪除申請經驗證並執行後，所有雲端遊戲存檔、已蒐集寫真卡及虛擬道具均無法復原。",
-      prob_upper_heading: "上層卡池 (62F-45F / 共 7 款)",
-      prob_lower_heading: "下層卡池 (34F-2F / 共 7 款)",
-      prob_table_head: ["卡片 ID", "角色", "標題", "單格基礎機率", "兩張抽出機率", "第 2 張付費揭曉 (50 鑽石, 剩餘 N-1)"]
+      prob_upper_heading: "付費機密紀錄 A - 上層 (62F-45F / 19 款，50 鑽石)",
+      prob_lower_heading: "付費機密紀錄 A - 下層 (34F-2F / 18 款，50 鑽石)",
+      prob_table_head: ["卡片 ID", "卡池", "角色", "標題", "單張機率 (1 / N)"]
     }
   };
 

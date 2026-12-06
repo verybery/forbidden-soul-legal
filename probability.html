@@ -20,10 +20,12 @@
     </section>
 
     <section class="doc-section">
-      <h2 id="upper-heading">Upper Floors Pool (62F-45F / 7 Cards)</h2>
+      <h2 id="upper-heading">Paid Secret Archive A - Upper (62F-45F)</h2>
       <table class="info-table" id="upper-table"></table>
-      <h2 id="lower-heading">Lower Floors Pool (34F-2F / 7 Cards)</h2>
+      <h2 id="lower-heading">Paid Secret Archive A - Lower (34F-2F)</h2>
       <table class="info-table" id="lower-table"></table>
+      <h2 id="free-heading">Free Archive B (Upper 13 + Lower 12)</h2>
+      <table class="info-table" id="free-table"></table>
     </section>
   </main>
   <footer id="site-footer" class="site-footer"></footer>
@@ -33,6 +35,7 @@
       var ctx = window.MM_LEGAL.renderChrome("prob");
       var copy = ctx.copy;
       var pools = window.MM_LEGAL.pools;
+      var lang = ctx.lang || "ko";
 
       document.getElementById("badge").textContent = copy.badge;
       document.getElementById("prob-title").textContent = copy.prob_title;
@@ -40,21 +43,33 @@
       document.getElementById("prob-summary").textContent = copy.prob_rule_summary;
       document.getElementById("upper-heading").textContent = copy.prob_upper_heading;
       document.getElementById("lower-heading").textContent = copy.prob_lower_heading;
+      var freeTitle = lang === "en" ? "Free Archive B (Upper 13 / Lower 12 - 0 Diamonds)" : (lang === "zh-TW" ? "免費紀錄 B (上層 13 / 下層 12，免費開啟)" : "무료 기록 B (상층부 13종 / 하층부 12종, 무료)");
+      document.getElementById("free-heading").textContent = freeTitle;
 
-      function renderPoolTable(targetId, list) {
-        var n = list.length;
-        var slotPct = (100 / n).toFixed(2) + "%";
-        var pairPct = (200 / n).toFixed(2) + "%";
-        var secondPct = (100 / (n - 1)).toFixed(2) + "%";
+      function renderPoolTable(targetId, list, poolLabel) {
+        var n = list.length || 1;
+        var pct = (100 / n).toFixed(2) + "%";
         var head = "<thead><tr>" + copy.prob_table_head.map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead>";
         var body = "<tbody>" + list.map(function (c) {
-          return "<tr><td><code>" + c.id + "</code></td><td>" + c.character + "</td><td>" + c.skin_title + "</td><td>" + slotPct + "</td><td>" + pairPct + "</td><td><strong>" + secondPct + "</strong></td></tr>";
+          return "<tr><td><code>" + c.id + "</code></td><td>" + poolLabel + "</td><td>" + c.character + "</td><td>" + c.skin_title + "</td><td><strong>" + pct + "</strong></td></tr>";
         }).join("") + "</tbody>";
         document.getElementById(targetId).innerHTML = head + body;
       }
 
-      renderPoolTable("upper-table", pools.upper);
-      renderPoolTable("lower-table", pools.lower);
+      var paidTag = lang === "en" ? "Secret A (50)" : (lang === "zh-TW" ? "機密 A (50)" : "시크릿 A (50 다이아)");
+      var freeUpTag = lang === "en" ? "Free B Upper" : (lang === "zh-TW" ? "免費 B 上層" : "무료 B 상층");
+      var freeLoTag = lang === "en" ? "Free B Lower" : (lang === "zh-TW" ? "免費 B 下層" : "무료 B 하층");
+      renderPoolTable("upper-table", pools.paid_upper || [], paidTag);
+      renderPoolTable("lower-table", pools.paid_lower || [], paidTag);
+
+      var nUp = (pools.free_upper || []).length || 1;
+      var nLo = (pools.free_lower || []).length || 1;
+      var fHead = "<thead><tr>" + copy.prob_table_head.map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead>";
+      var fBody = "<tbody>" +
+        (pools.free_upper || []).map(function (c) { return "<tr><td><code>" + c.id + "</code></td><td>" + freeUpTag + "</td><td>" + c.character + "</td><td>" + c.skin_title + "</td><td><strong>" + (100 / nUp).toFixed(2) + "%</strong></td></tr>"; }).join("") +
+        (pools.free_lower || []).map(function (c) { return "<tr><td><code>" + c.id + "</code></td><td>" + freeLoTag + "</td><td>" + c.character + "</td><td>" + c.skin_title + "</td><td><strong>" + (100 / nLo).toFixed(2) + "%</strong></td></tr>"; }).join("") +
+        "</tbody>";
+      document.getElementById("free-table").innerHTML = fHead + fBody;
     })();
   </script>
 </body>
