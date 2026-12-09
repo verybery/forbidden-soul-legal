@@ -105,7 +105,7 @@
         var body = buildTicket();
         var subject = "[Forbidden Soul] Account Deletion Request";
         var box = document.getElementById("status-box");
-        box.textContent = "Opening email client for " + p.support_email + " ...";
+        box.textContent = ctx.lang === "ja" ? (p.support_email + " 宛のメールアプリを開いています...") : ("Opening email client for " + p.support_email + " ...");
         box.classList.add("visible");
         window.location.href = "mailto:" + encodeURIComponent(p.support_email) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
@@ -115,7 +115,7 @@
         var box = document.getElementById("status-box");
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(function () {
-            box.textContent = "Copied deletion request text. Send to " + p.support_email + ".";
+            box.textContent = ctx.lang === "ja" ? ("削除申請文をコピーしました。" + p.support_email + " 宛にお送りください。") : ("Copied deletion request text. Send to " + p.support_email + ".");
             box.classList.add("visible");
           });
         } else {

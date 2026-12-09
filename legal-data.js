@@ -45,6 +45,19 @@
       cpo_name: "Yoonho Choi",
       cpo_title: "負責人 (CEO)",
       cpo_contact: "hello.jejelab@gmail.com"
+    },
+    ja: {
+      entity_type: "個人事業主 (大韓民国 一般課税事業者)",
+      company_name: "Jejelab",
+      representative_name: "Yoonho Choi",
+      business_registration_no: "547-25-02378 (KR)",
+      ecommerce_registration_no: "2026-Seoul-Dongjak-1439 (KR)",
+      business_address: "402, 10 Seongdae-ro 6ma-gil, Dongjak-gu, Seoul, Republic of Korea",
+      support_phone: "+82-50-6552-7714",
+      support_email: "hello.jejelab@gmail.com",
+      cpo_name: "Yoonho Choi",
+      cpo_title: "代表 (CEO)",
+      cpo_contact: "hello.jejelab@gmail.com"
     }
   };
 
@@ -72,7 +85,7 @@
       "{{representative_name}}": p.representative_name,
       "{{business_registration_no}}": p.business_registration_no,
       "{{ecommerce_registration_no}}": ecNo,
-      "{{ecommerce_registration_inline}}": ecNo ? (" | 통신판매업: " + ecNo) : "",
+      "{{ecommerce_registration_inline}}": ecNo ? ((lang === "ja" ? " | 通販届出: " : (lang === "en" ? " | E-Commerce: " : " | 통신판매업: ")) + ecNo) : "",
       "{{business_address}}": p.business_address,
       "{{support_phone}}": p.support_phone,
       "{{support_email}}": p.support_email,
@@ -110,6 +123,13 @@
       terms: "服務條款",
       delete_acc: "刪除帳號",
       prob: "機率公告 (%)"
+    },
+    ja: {
+      home: "法務ホーム",
+      privacy: "プライバシーポリシー",
+      terms: "利用規約・法定表記",
+      delete_acc: "アカウント削除",
+      prob: "提供割合 (%)"
     }
   };
 
@@ -704,16 +724,118 @@
       prob_upper_heading: "付費機密紀錄 A - 上層 (62F-45F / 19 款，50 鑽石)",
       prob_lower_heading: "付費機密紀錄 A - 下層 (34F-2F / 18 款，50 鑽石)",
       prob_table_head: ["卡片 ID", "卡池", "角色", "標題", "單張機率 (1 / N)"]
+    },
+    ja: {
+      badge: "公式法務・情報透明性ポータル",
+      home_title: "Forbidden Soul 法務・プライバシーポータル",
+      home_lead: "{{company_name}} が運営するモバイルゲーム『Forbidden Soul』のプライバシーポリシー、利用規約、資金決済法に基づく表示、特定商取引法に基づく表記、アカウント削除申請および提供割合をご確認いただけます。",
+      card_privacy_title: "プライバシーポリシー (APPI対応)",
+      card_privacy_desc: "取得情報、利用目的、Google Cloud(韓国)およびGoogle LLC(米国)への国外移転、リワード広告(AD_ID)、削除請求窓口をご案内します。",
+      card_terms_title: "利用規約・資金決済法・特定商取引法",
+      card_terms_desc: "有償・無償ダイヤの区分、無償優先消費、資金決済法に基づく表示および特定商取引法に基づく表記を掲載しています。",
+      card_delete_title: "アカウント・データ削除申請",
+      card_delete_desc: "アプリを削除済みの場合でも、本公開ページからアカウントおよびサーバーデータの削除を申請できます。",
+      card_prob_title: "フォトカード提供割合 (%)",
+      card_prob_desc: "無料記録 B (25種) と有償シークレット記録 A (37種、50ダイヤ) の分離プール提供割合を公開しています。",
+      open_btn: "詳細を見る",
+      privacy_title: "プライバシーポリシー",
+      privacy_lead: "規約バージョン: {{terms_version}} | 運営事業者: {{company_name}} | パッケージ: {{package_name}}",
+      privacy_body:
+        "1. 取得する情報\n" +
+        "- アカウント識別情報: Googleログイン固有識別子(UID)およびセッショントークン。\n" +
+        "- ゲーム進行・台帳データ: 所持品、探索進捗、獲得フォトカード、有償・無償ダイヤ残高台帳、同意履歴。\n" +
+        "- 決済検証情報: Google Play購入トークンおよび注文識別子(クレジットカード番号等の決済手段原文は取得しません)。\n" +
+        "- お問い合わせ情報: {{support_email}} へのご連絡時にご提供いただくメールアドレスおよびお問い合わせ内容。\n\n" +
+        "2. 利用目的、保管先および外国にある第三者への提供・委託\n" +
+        "- 主なサーバー保管先: ゲーム進行データおよび残高台帳はGoogle Cloudソウルリージョン(asia-northeast3、大韓民国)に保存・処理されます。\n" +
+        "- 国外移転・委託先: Google LLC (Google Play / Google Cloud / Firebase、米国カリフォルニア州 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA、プライバシー窓口: https://support.google.com/policies/contact/general_privacy_form) へ認証・クラウド同期・決済検証のためHTTPS(TLS)暗号化通信にて送信し、アカウント削除または法定保管期間の満了まで保有します。\n" +
+        "- 任意のリワード広告(無料復活)視聴時に限り、Google AdMob SDKが広告配信および不正防止の目的でAndroid広告ID(AD_ID)等を処理する場合があります。端末設定(Google > 広告)からパーソナライズ制限やAD_IDのリセットが可能です。\n" +
+        "- 利用者はアプリ内「設定 > アカウント」からの削除または {{support_email}} への連絡により国外移転を拒否できます(この場合Googleログイン連携セーブおよびアプリ内課金は提供できません)。\n\n" +
+        "3. 保有期間・削除およびお問い合わせ窓口\n" +
+        "アプリ内または本ポータルからのアカウント削除確定後、ゲームデータとアカウント識別子は即時消去されます(決済検証記録等の法令保管対象データは5年間分離保管後に消去します)。\n" +
+        "- 個人情報保護責任者 ({{cpo_name}}, {{cpo_title}}): {{cpo_contact}} / {{support_phone}}\n\n" +
+        "施行日: 2026年12月2日",
+      terms_title: "サービス利用規約・資金決済法・特定商取引法に基づく表記",
+      terms_lead: "規約バージョン: {{terms_version}} | 運営事業者: {{company_name}} | 所在地: {{business_address}}",
+      terms_body:
+        "第1条 (目的および事業者情報)\n" +
+        "本規約は {{company_name}} (以下「運営者」) が提供するモバイルゲーム『Forbidden Soul』の利用条件を定めます。\n" +
+        "- 事業者名 / 代表者: {{company_name}} / {{representative_name}}\n" +
+        "- 事業者登録番号: {{business_registration_no}} / 通販届出: {{ecommerce_registration_no}}\n" +
+        "- 所在地: {{business_address}} | お問い合わせ: {{support_email}} / {{support_phone}}\n\n" +
+        "第2条 (有償・無償ダイヤの区分と利用規定)\n" +
+        "1. アカウント内のダイヤは「有償ダイヤ」と「無償ダイヤ」を分離して管理し、消費時は無償ダイヤから優先的に消費されます。\n" +
+        "2. 法令に定める場合を除き、購入済み有償ダイヤおよび消費済みデジタルコンテンツ(疲労回復 100ダイヤ、フォトカード解放 50ダイヤ等)の返品・キャンセルおよび払戻しはできません。\n" +
+        "3. 未成年者が有償商品を購入する場合は法定代理人の同意が必要です。\n\n" +
+        "第3条 (サービス終了および準拠法)\n" +
+        "サービスを終了する場合は終了日の少なくとも30日前までに通知し、資金決済法その他の法令に従い未使用有償ダイヤの払戻し手続を行います。日本国の強行法規が優先適用される場合を除き、本規約は大韓民国法に準拠します。\n\n" +
+        "【資金決済法に基づく表示】\n" +
+        "- 前払式支払手段の名称: 有償ダイヤ (アプリ内通貨)\n" +
+        "- 発行事業者: {{company_name}} (代表者: {{representative_name}} / 所在地: {{business_address}})\n" +
+        "- 支払可能金額等: 保有上限なし (未成年者は保護者同意が必要)\n" +
+        "- 有効期間: なし (サービス提供終了時まで有効)\n" +
+        "- ご利用場所: モバイルゲーム『Forbidden Soul』(com.jejelab.forbiddensoul) アプリ内に限る\n" +
+        "- 払戻しについて: 法令に定める場合(サービス終了時等)を除き、原則として払戻し・換金はできません\n" +
+        "- 未使用残高の確認方法: アプリ内「ダイヤショップ」画面上部に有償・無償の内訳を常時表示\n" +
+        "- お問い合わせ窓口: {{support_email}} / {{support_phone}}\n\n" +
+        "【特定商取引法に基づく表記】\n" +
+        "- 販売事業者: {{company_name}} / 代表責任者: {{representative_name}}\n" +
+        "- 所在地: {{business_address}}\n" +
+        "- 電話番号: {{support_phone}} / メールアドレス: {{support_email}}\n" +
+        "- 販売価格: 各商品購入画面およびGoogle Play決済画面に税込JPY等で表示\n" +
+        "- 商品代金以外の必要料金: アプリダウンロードおよび通信にかかるパケット通信料\n" +
+        "- 支払方法・時期: Google Play決済、購入手続完了時に課金\n" +
+        "- 引渡時期: 決済完了およびサーバー検証後、即時に付与\n" +
+        "- 返品・キャンセル: デジタルコンテンツの性質上、購入手続完了後の返品・キャンセル不可(法令上の例外およびGoogle Play規定に従います)\n" +
+        "- 動作環境: Google Play ストア記載の対応OS・端末要件に準拠\n\n" +
+        "施行日: 2026年12月2日",
+      delete_title: "アカウントおよびデータ削除申請",
+      delete_lead: "Google Playアカウント削除要件に準拠し、アプリ内および本公開Webページの両方から削除申請を受け付けています。",
+      delete_inapp_title: "方法 1: アプリ内から即時削除",
+      delete_inapp_steps: "Forbidden Soul を起動 > 63階屋上「設定」 > アカウント > アカウントとデータを削除 > 削除を再確認",
+      delete_web_title: "方法 2: アプリ削除後のWeb申請",
+      delete_web_desc: "すでにアプリをアンインストール済みの場合は、下記フォームより申請文を作成し {{support_email}} 宛にお送りください。本人確認後、7営業日以内にサーバーデータを削除します。",
+      delete_table_head: ["区分", "対象データ", "取扱いおよび保管期間"],
+      delete_table_rows: [
+        ["即時永久削除", "Googleアカウントハッシュ識別子、探索・所持品セーブ、獲得フォトカード、同意履歴", "確定後直ちに完全消去 (復元不可)"],
+        ["法令に基づく分離保管", "Google Play決済検証参照キー、注文識別子、紛争・問い合わせ対応記録", "税務および関連法令に基づき最大5年間分離保管後に消去"]
+      ],
+      form_uid_label: "Googleアカウントのメールアドレスまたはアプリ内 UID",
+      form_uid_placeholder: "例: player@gmail.com または アカウント UID",
+      form_reason_label: "申請内容",
+      form_reason_options: ["アカウントおよびすべてのクラウドゲームデータを完全削除", "クラウドゲーム進行データのみ消去"],
+      form_note_label: "補足事項 (任意)",
+      form_submit_btn: "メールアプリで削除申請を作成",
+      form_copy_btn: "申請内容をコピー",
+      prob_title: "フォトカード提供割合表示 (%)",
+      prob_lead: "探索ごとに上層(62F-45F)へ1か所、下層(34F-2F)へ1-2か所のフォトカード遭遇ポイントが配置されます。左スロットは無料記録 B、右スロットは有償シークレット記録 A (50ダイヤ) です。",
+      prob_rule_summary:
+        "抽選仕様: 無料記録 B (上層 13種 / 下層 12種) と有償シークレット記録 A (上層 19種 / 下層 18種) は完全に分離されており、各区間の未所持カード(N種)を優先候補として 100 / N% の均等確率で抽選されます。\n" +
+        "50ダイヤを消費するのは右側のシークレット記録 A (全37種) のみです。",
+      op_heading: "運営者・特定商取引法に基づく事業者情報",
+      op_labels: ["事業者名 / アプリ", "パッケージ名", "代表責任者", "事業者登録番号", "所在地", "個人情報保護責任者", "お問い合わせ窓口"],
+      ds_heading: "Google Play データセーフティ概要",
+      ds_head: ["データ区分", "取得項目", "利用目的", "広告目的の共有・販売"],
+      ds_rows: [
+        ["アプリ活動・アカウント情報", "Google UID、クラウドセーブ進行、規約同意記録", "ログイン認証およびクラウドセーブ同期", "なし (Google LLC / Firebase へ業務委託)"],
+        ["財務情報 (購入履歴)", "Google Play購入トークン、注文ID (カード番号は非取得)", "サーバー決済検証、不正防止、法定台帳保管", "なし"]
+      ],
+      ret_heading: "データ削除範囲および法定保管基準",
+      del_warn: "アカウント削除が確定・実行されると、クラウドセーブ、獲得済みフォトカードおよび仮想通貨は復元できません。",
+      prob_upper_heading: "有償シークレット記録 A - 上層 (62F-45F / 19種、50ダイヤ)",
+      prob_lower_heading: "有償シークレット記録 A - 下層 (34F-2F / 18種、50ダイヤ)",
+      prob_table_head: ["カード ID", "プール", "キャラクター", "タイトル", "提供割合 (1 / N)"]
     }
   };
 
   function getLang() {
     var params = new URLSearchParams(window.location.search);
     var q = params.get("lang");
-    if (q === "ko" || q === "en" || q === "zh-TW") {
+    if (q === "ko" || q === "en" || q === "zh-TW" || q === "ja") {
       return q;
     }
     var nav = (navigator.language || "").toLowerCase();
+    if (nav.indexOf("ja") === 0) return "ja";
     if (nav.indexOf("zh") === 0) return "zh-TW";
     if (nav.indexOf("en") === 0) return "en";
     return "ko";
@@ -742,7 +864,8 @@
     var langs = [
       { code: "ko", label: "KR 한국어" },
       { code: "en", label: "US English" },
-      { code: "zh-TW", label: "TW 繁體中文" }
+      { code: "zh-TW", label: "TW 繁體中文" },
+      { code: "ja", label: "JP 日本語" }
     ];
     var langHtml = langs.map(function (l) {
       var cls = l.code === lang ? "lang-btn active" : "lang-btn";
