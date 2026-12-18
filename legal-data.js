@@ -495,19 +495,15 @@
         "6. 아동 개인정보 보호\n" +
         "- 한국 개인정보 보호법상 만 14세 미만(미국 COPPA상 만 13세 미만) 아동의 계정 생성 및 개인정보 수집을 제한하며, 본 서비스는 오컬트/생존 공포 장르로 스토어 연령 등급 기준을 따릅니다.\n\n" +
         "7. 개인정보 보호책임자, 문의처 및 권익침해 구제방법\n" +
-        "- 성명/직책: {{cpo_name}} ({{cpo_title}}) | 연락처: {{cpo_contact}} / {{support_phone}}\n" +
+        "- 성명/직책: {{cpo_name}} ({{cpo_title}}) | 연락처: {{cpo_contact}}\n" +
         "- 이용자는 개인정보 열람·정정·삭제·처리정지 및 동의 거부를 요청할 수 있으며, 필수 항목 미동의 시 로그인 및 게임 저장 이용이 제한됩니다.\n" +
         "- 권익침해 구제 문의: 개인정보 분쟁조정위원회(1833-6972, www.kopico.go.kr), 개인정보침해신고센터(118, privacy.kisa.or.kr), 대검찰청(1301), 경찰청(182)\n\n" +
         "시행일: 2026년 12월 2일",
       terms_title: "서비스 이용약관",
-      terms_lead: "시행 버전: {{terms_version}} | 운영사: {{company_name}} | 사업자등록번호: {{business_registration_no}}",
+      terms_lead: "시행 버전: {{terms_version}} | 운영사: {{company_name}}",
       terms_body:
-        "제1조 (목적 및 운영사 정보)\n" +
-        "본 약관은 {{company_name}}(이하 '운영사')가 제공하는 '금제(Forbidden Soul)'의 이용 조건과 권리/의무를 정합니다.\n" +
-        "- 상호/대표자: {{company_name}} / {{representative_name}}\n" +
-        "- 사업자등록번호: {{business_registration_no}}{{ecommerce_registration_inline}}\n" +
-        "- 사업장 주소: {{business_address}}\n" +
-        "- 고객센터: {{support_email}} / {{support_phone}}\n\n" +
+        "제1조 (목적)\n" +
+        "본 약관은 {{company_name}}(이하 '운영사')가 제공하는 '금제(Forbidden Soul)'의 이용 조건과 권리/의무를 정합니다.\n\n" +
         "제2조 (계정 관리 및 이용 제한)\n" +
         "1. 서비스는 Google 계정을 연동해 클라우드 저장을 제공합니다.\n" +
         "2. 클라이언트 변조, 비정상 결제 시도, 타인 계정 도용 시 이용이 제한될 수 있습니다.\n\n" +
@@ -520,6 +516,11 @@
         "서비스를 영구 종료하는 경우 종료일 최소 30일 전에 공지하며, 관련 법령에 따라 미사용 유료 다이아의 환불 절차를 안내합니다.\n\n" +
         "제5조 (준거법 및 분쟁 해결)\n" +
         "본 약관은 대한민국 법령에 따라 해석 및 적용되며, 분쟁이 발생한 경우 민사소송법상 관할 법원에 소를 제기할 수 있습니다.\n\n" +
+        "부칙 (운영사 정보)\n" +
+        "- 상호/대표자: {{company_name}} / {{representative_name}}\n" +
+        "- 사업자등록번호: {{business_registration_no}}{{ecommerce_registration_inline}}\n" +
+        "- 사업장 주소: {{business_address}}\n" +
+        "- 고객센터: {{support_email}} / {{support_phone}}\n\n" +
         "시행일: 2026년 12월 2일",
       delete_title: "계정 및 데이터 삭제 요청",
       delete_lead: "앱 내부와 외부 웹 양쪽에서 모두 계정 삭제를 지원합니다 (Google Play 계정 삭제 정책 준수).",
@@ -544,7 +545,7 @@
       prob_rule_summary:
         "추출 규칙: 좌측 슬롯(무료 B: 상층 13종 / 하층 12종)과 우측 슬롯(유료 시크릿 A: 상층 19종 / 하층 18종)이 완전 분리되어, 각 풀의 현재 구간 미보유 카드(N종)에서 100 / N% 균등 확률로 1장씩 추출됩니다.\n" +
         "50 다이아 유료 개봉 대상은 우측 시크릿 기록 A 풀 37종 전용이며, 구간 내 미보유를 모두 수집하면 해당 풀 전체 미보유 -> 구간 전체 순서로 전환됩니다.",
-      op_heading: "운영사 및 사업자 정보",
+      op_heading: "사업자 정보 확인",
       op_labels: ["운영사 / 앱", "패키지명", "대표자", "사업자등록번호", "사업장 주소", "개인정보 보호책임자", "고객센터"],
       ds_heading: "Google Play 데이터 보안 요약",
       ds_head: ["데이터 범주", "수집 항목", "이용 목적", "광고 공유/판매 여부"],
@@ -587,10 +588,10 @@
         "The Service is NOT directed to children under 13 and carries mature survival horror themes. We do not knowingly collect personal information from anyone under 13.\n\n" +
         "5. Deletion Rights, Security & Retention\n" +
         "You may delete your account immediately in the app (Rooftop Settings > Account) or submit a deletion request on this portal. Upon deletion, gameplay saves, photocards, consents, and UID links are permanently erased; billing verification references may be retained up to 5 years solely where required by tax or fraud-prevention laws.\n" +
-        "- Privacy Officer ({{cpo_name}}, {{cpo_title}}): {{cpo_contact}} / {{support_phone}}\n\n" +
+        "- Privacy Officer ({{cpo_name}}, {{cpo_title}}): {{cpo_contact}}\n\n" +
         "Effective Date: 2026-12-02",
       terms_title: "Terms of Service (US / Global)",
-      terms_lead: "Effective Version: {{terms_version}} | Operator: {{company_name}} | Address: {{business_address}}",
+      terms_lead: "Effective Version: {{terms_version}} | Operator: {{company_name}}",
       terms_body:
         "1. License Grant\n" +
         "{{company_name}} grants you a limited, revocable, non-exclusive, non-transferable license to access 'Forbidden Soul' solely for personal, non-commercial entertainment.\n\n" +
@@ -602,9 +603,11 @@
         "- Purchases are handled via Google Play Billing. Refunds follow Google Play's Refund Policy and applicable consumer laws. Consumed items (Fatigue Refill 100 Diamonds, 2nd Photocard reveal 50 Diamonds) are final once delivered.\n\n" +
         "4. Disclaimers & Limitation of Liability\n" +
         "TO THE FULLEST EXTENT PERMITTED BY LAW, THE SERVICE IS PROVIDED 'AS IS' AND 'AS AVAILABLE' WITHOUT WARRANTIES OF ANY KIND, AND OPERATOR IS NOT LIABLE FOR INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES. NOTHING HEREIN WAIVES STATUTORY RIGHTS THAT CANNOT BE WAIVED BY LAW.\n\n" +
-        "5. Governing Law & Contact\n" +
+        "5. Governing Law & Operator Appendix\n" +
         "Subject to mandatory consumer laws of your residence, these Terms are governed by the laws of the Republic of Korea.\n" +
-        "Contact: {{support_email}} / {{support_phone}}\n\n" +
+        "- Operator: {{company_name}} ({{representative_name}}) | Reg.: {{business_registration_no}}{{ecommerce_registration_inline}}\n" +
+        "- Address: {{business_address}}\n" +
+        "- Contact: {{support_email}} / {{support_phone}}\n\n" +
         "Effective Date: 2026-12-02",
       delete_title: "Account & Data Deletion Request",
       delete_lead: "Available both inside the app and on this public webpage in accordance with Google Play Data Safety requirements.",
@@ -671,22 +674,23 @@
         "- 您可隨時透過「設定 > 帳號管理」刪除帳號或來信 {{support_email}} 拒絕跨境傳輸與處理；惟拒絕後將無法提供需驗證 Google 帳號之雲端存檔與內購服務。\n\n" +
         "3. 當事人權利與保存期限\n" +
         "依台灣個人資料保護法第3條，您可請求查詢、閱覽、複製、更正或刪除個人資料。透過遊戲內「設定 > 帳號管理」或本網頁提出刪除申請後，遊戲紀錄與帳號識別將立即移除；依法需保存之交易驗證憑證將分離保存 5 年後銷毀。\n\n" +
-        "4. 聯絡窗口 ({{cpo_name}}，{{cpo_title}}): {{cpo_contact}} / {{support_phone}}\n\n" +
+        "4. 聯絡窗口 ({{cpo_name}}，{{cpo_title}}): {{cpo_contact}}\n\n" +
         "生效日期：2026 年 12 月 2 日",
       terms_title: "線上遊戲服務條款",
-      terms_lead: "版本編號：{{terms_version}} | 營運商：{{company_name}} | 登記證號：{{business_registration_no}}",
+      terms_lead: "版本編號：{{terms_version}} | 營運商：{{company_name}}",
       terms_body:
-        "第1條 (營運商資訊與適用範圍)\n" +
-        "本條款規範 {{company_name}} 提供之《禁制 (Forbidden Soul)》遊戲服務權利義務。\n" +
-        "- 營運商/代表人：{{company_name}} / {{representative_name}}\n" +
-        "- 統一編號/登記證號：{{business_registration_no}}\n" +
-        "- 營業地址：{{business_address}} | 客服信箱：{{support_email}} / {{support_phone}}\n\n" +
+        "第1條 (適用範圍)\n" +
+        "本條款規範 {{company_name}} 提供之《禁制 (Forbidden Soul)》遊戲服務權利義務。\n\n" +
         "第2條 (付費與免費鑽石區分及退費規範)\n" +
         "1. 帳號內明確區分「付費購買鑽石」與「免費贈送鑽石」，遊戲內消耗時優先扣除免費鑽石。\n" +
         "2. 透過 Google Play 購買後 7 日內且完全未使用之付費鑽石，得申請退費；已消耗於疲勞度回復 (100 鑽石) 或寫真卡第二張開啟 (50 鑽石) 之商品，一經提供即無法退費。\n" +
         "3. 限制行為能力人應經法定代理人同意後購買。\n\n" +
         "第3條 (終止營運通知、準據法與爭議處理)\n" +
         "如本服務終止營運，將於終止日至少 30 日前公告，並依定型化契約規定辦理未使用付費鑽石退費。除台灣強制性消費者保護規定優先適用外，本條款以大韓民國法律為準據法。\n\n" +
+        "附則 (營運商資訊)\n" +
+        "- 營運商/代表人：{{company_name}} / {{representative_name}}\n" +
+        "- 統一編號/登記證號：{{business_registration_no}}{{ecommerce_registration_inline}}\n" +
+        "- 營業地址：{{business_address}} | 客服信箱：{{support_email}} / {{support_phone}}\n\n" +
         "生效日期：2026 年 12 月 2 日",
       delete_title: "帳號與資料刪除申請",
       delete_lead: "提供遊戲內即時刪除與外部網頁申請兩種管道 (符合 Google Play 帳號刪除規範)。",
@@ -711,7 +715,7 @@
       prob_rule_summary:
         "抽取規則：免費紀錄 B (上層 13 款 / 下層 12 款) 與機密紀錄 A (上層 19 款 / 下層 18 款) 完全分池，各自優先於當前區間未持有卡片 (N 款) 中以 100 / N% 均等抽出 1 張。\n" +
         "消耗 50 鑽石僅開啟右側機密紀錄 A。",
-      op_heading: "營運商與商業登記資訊",
+      op_heading: "檢視營運商資訊",
       op_labels: ["營運商 / 遊戲名稱", "套件名稱", "代表人", "營業登記證號", "營業地址", "個資聯絡窗口", "客服聯絡"],
       ds_heading: "Google Play 資料安全性摘要",
       ds_head: ["資料類別", "蒐集項目", "使用目的", "廣告共享或販售"],
@@ -753,16 +757,13 @@
         "- 利用者はアプリ内「設定 > アカウント」からの削除または {{support_email}} への連絡により国外移転を拒否できます(この場合Googleログイン連携セーブおよびアプリ内課金は提供できません)。\n\n" +
         "3. 保有期間・削除およびお問い合わせ窓口\n" +
         "アプリ内または本ポータルからのアカウント削除確定後、ゲームデータとアカウント識別子は即時消去されます(決済検証記録等の法令保管対象データは5年間分離保管後に消去します)。\n" +
-        "- 個人情報保護責任者 ({{cpo_name}}, {{cpo_title}}): {{cpo_contact}} / {{support_phone}}\n\n" +
+        "- 個人情報保護責任者 ({{cpo_name}}, {{cpo_title}}): {{cpo_contact}}\n\n" +
         "施行日: 2026年12月2日",
       terms_title: "サービス利用規約・資金決済法・特定商取引法に基づく表記",
-      terms_lead: "規約バージョン: {{terms_version}} | 運営事業者: {{company_name}} | 所在地: {{business_address}}",
+      terms_lead: "規約バージョン: {{terms_version}} | 運営事業者: {{company_name}}",
       terms_body:
-        "第1条 (目的および事業者情報)\n" +
-        "本規約は {{company_name}} (以下「運営者」) が提供するモバイルゲーム『Forbidden Soul』の利用条件を定めます。\n" +
-        "- 事業者名 / 代表者: {{company_name}} / {{representative_name}}\n" +
-        "- 事業者登録番号: {{business_registration_no}} / 通販届出: {{ecommerce_registration_no}}\n" +
-        "- 所在地: {{business_address}} | お問い合わせ: {{support_email}} / {{support_phone}}\n\n" +
+        "第1条 (目的および適用)\n" +
+        "本規約は {{company_name}} (以下「運営者」) が提供するモバイルゲーム『Forbidden Soul』の利用条件を定めます。\n\n" +
         "第2条 (有償・無償ダイヤの区分と利用規定)\n" +
         "1. アカウント内のダイヤは「有償ダイヤ」と「無償ダイヤ」を分離して管理し、消費時は無償ダイヤから優先的に消費されます。\n" +
         "2. 法令に定める場合を除き、購入済み有償ダイヤおよび消費済みデジタルコンテンツ(疲労回復 100ダイヤ、フォトカード解放 50ダイヤ等)の返品・キャンセルおよび払戻しはできません。\n" +
@@ -812,7 +813,7 @@
       prob_rule_summary:
         "抽選仕様: 無料記録 B (上層 13種 / 下層 12種) と有償シークレット記録 A (上層 19種 / 下層 18種) は完全に分離されており、各区間の未所持カード(N種)を優先候補として 100 / N% の均等確率で抽選されます。\n" +
         "50ダイヤを消費するのは右側のシークレット記録 A (全37種) のみです。",
-      op_heading: "運営者・特定商取引法に基づく事業者情報",
+      op_heading: "事業者情報を表示",
       op_labels: ["事業者名 / アプリ", "パッケージ名", "代表責任者", "事業者登録番号", "所在地", "個人情報保護責任者", "お問い合わせ窓口"],
       ds_heading: "Google Play データセーフティ概要",
       ds_head: ["データ区分", "取得項目", "利用目的", "広告目的の共有・販売"],
@@ -901,7 +902,7 @@
     var p = getProfile(lang);
     f.innerHTML =
       '<div class="footer-inner">' +
-        "<span>" + p.company_name + " | Rep: " + p.representative_name + " | Reg: " + p.business_registration_no + (p.ecommerce_registration_no ? (" / " + p.ecommerce_registration_no) : "") + "</span>" +
+        "<span>" + p.company_name + " | " + p.app_name + "</span>" +
         '<span>Support: <a href="mailto:' + p.support_email + '">' + p.support_email + "</a> | Ver " + p.terms_version + "</span>" +
       "</div>";
   }
