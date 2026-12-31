@@ -17,6 +17,11 @@
 
     <section class="bento-grid" id="home-cards"></section>
 
+    <section class="doc-section">
+      <h2 id="rating-heading">Official Age Ratings</h2>
+      <div id="rating-body" class="doc-body"></div>
+    </section>
+
     <details class="op-details">
       <summary id="op-heading">Operator Information</summary>
       <table class="info-table" id="op-table"></table>
@@ -35,6 +40,8 @@
       document.getElementById("badge").textContent = copy.badge;
       document.getElementById("home-title").textContent = r(copy.home_title);
       document.getElementById("home-lead").textContent = r(copy.home_lead);
+      document.getElementById("rating-heading").textContent = copy.rating_heading || "";
+      document.getElementById("rating-body").textContent = copy.rating_body || "";
       document.getElementById("op-heading").textContent = copy.op_heading;
 
       var cards = [

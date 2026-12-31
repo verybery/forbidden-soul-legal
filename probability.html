@@ -27,6 +27,13 @@
       <h2 id="free-heading">Free Archive B (Upper 13 + Lower 12)</h2>
       <table class="info-table" id="free-table"></table>
     </section>
+
+    <section class="doc-section">
+      <h2 id="crow-heading">Crow Scout Reward Odds</h2>
+      <table class="info-table" id="crow-table"></table>
+      <h2 id="b2-heading">Building 2 Photocard Unlock Rule</h2>
+      <div id="b2-note" class="doc-body"></div>
+    </section>
   </main>
   <footer id="site-footer" class="site-footer"></footer>
   <script src="legal-data.js"></script>
@@ -70,6 +77,17 @@
         (pools.free_lower || []).map(function (c) { return "<tr><td><code>" + c.id + "</code></td><td>" + freeLoTag + "</td><td>" + c.character + "</td><td>" + c.skin_title + "</td><td><strong>" + (100 / nLo).toFixed(2) + "%</strong></td></tr>"; }).join("") +
         "</tbody>";
       document.getElementById("free-table").innerHTML = fHead + fBody;
+
+      document.getElementById("crow-heading").textContent = copy.crow_heading || "";
+      var cHead = "<thead><tr>" + (copy.crow_table_head || []).map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead>";
+      var cBody = "<tbody>" + (copy.crow_rows || []).map(function (row) {
+        return "<tr>" + row.map(function (cell, idx) {
+          return idx === 0 ? ("<td><strong>" + cell + "</strong></td>") : ("<td>" + cell + "</td>");
+        }).join("") + "</tr>";
+      }).join("") + "</tbody>";
+      document.getElementById("crow-table").innerHTML = cHead + cBody;
+      document.getElementById("b2-heading").textContent = copy.b2_prob_heading || "";
+      document.getElementById("b2-note").textContent = copy.b2_prob_note || "";
     })();
   </script>
 </body>

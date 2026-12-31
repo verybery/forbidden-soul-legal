@@ -466,7 +466,7 @@
       card_delete_title: "계정 및 데이터 삭제 요청",
       card_delete_desc: "앱을 삭제한 뒤에도 웹에서 직접 계정 삭제와 개인정보 파기를 요청할 수 있는 공식 경로입니다.",
       card_prob_title: "포토카드 확률형 요소 고지 (%)",
-      card_prob_desc: "무료 기록 B(25종)와 유료 시크릿 기록 A(37종) 분리 풀 및 50 다이아 개봉 확률 산출 방식을 공개합니다.",
+      card_prob_desc: "무료 기록 B(25종)·유료 시크릿 기록 A(37종) 확률, 까마귀 정찰 보상 확률 및 2빌딩 포토카드 해금 방식을 공개합니다.",
       open_btn: "문서 열기",
       privacy_title: "개인정보처리방침",
       privacy_lead: "시행 버전: {{terms_version}} | 운영사: {{company_name}} | 패키지: {{package_name}}",
@@ -543,8 +543,26 @@
       prob_title: "포토카드 확률형 요소 고지 (%)",
       prob_lead: "매 탐사 시 상층부(62F-45F) 1곳, 하층부(34F-2F) 1-2곳의 포토카드 조우가 배치되며, 좌측은 무료 기록 B, 우측은 시크릿 기록 A(50 다이아)로 분리 추출됩니다.",
       prob_rule_summary:
-        "추출 규칙: 좌측 슬롯(무료 B: 상층 13종 / 하층 12종)과 우측 슬롯(유료 시크릿 A: 상층 19종 / 하층 18종)이 완전 분리되어, 각 풀의 현재 구간 미보유 카드(N종)에서 100 / N% 균등 확률로 1장씩 추출됩니다.\n" +
-        "50 다이아 유료 개봉 대상은 우측 시크릿 기록 A 풀 37종 전용이며, 구간 내 미보유를 모두 수집하면 해당 풀 전체 미보유 -> 구간 전체 순서로 전환됩니다.",
+        "추출 규칙 (1빌딩): 좌측 슬롯(무료 B: 상층 13종 / 하층 12종)과 우측 슬롯(유료 시크릿 A: 상층 19종 / 하층 18종)이 완전 분리되어, 각 풀의 현재 구간 미보유 카드(N종)에서 100 / N% 균등 확률로 1장씩 추출됩니다.\n" +
+        "50 다이아 유료 개봉 대상은 우측 시크릿 기록 A 풀 37종 전용이며, 구간 내 미보유를 모두 수집하면 해당 풀 전체 미보유 -> 구간 전체 순서로 전환됩니다.\n" +
+        "까마귀 정찰 보상 확률과 2빌딩 확정 해금 기준은 아래 표에서 확인할 수 있습니다.\n" +
+        "본 게임에는 확률형 아이템이 포함되어 있습니다.",
+      crow_heading: "까마귀 정찰 보상 확률 (유료 갱신 / 즉시 완료 / 슬롯 확장 포함)",
+      crow_table_head: ["등급 / 소요 시간", "희귀 재료", "희귀 장비", "무료 다이아 (10%)", "비고"],
+      crow_rows: [
+        ["C등급 (1시간)", "12%", "2%", "5개 8% / 10개 2%", "기본 대성공 15% (리퍼 +3%)"],
+        ["B등급 (3시간)", "18%", "4%", "5개 5% / 10개 5%", "기본 대성공 15% (리퍼 +3%)"],
+        ["A등급 (8시간)", "25%", "7%", "5개 2% / 10개 8%", "동료별 추가 드롭 보너스는 파견 화면 표시 수치 합산 적용"]
+      ],
+      b2_prob_heading: "2빌딩 포토카드 해금 방식",
+      b2_prob_note: "2빌딩 시크릿 포토카드는 층별 지정 카드 50 다이아 확정 해금 방식이며 무작위 뽑기가 아닙니다 (중복 과금 없음).",
+      rating_heading: "공식 연령 등급 및 콘텐츠 안내 (IARC)",
+      rating_body:
+        "IARC 인증 ID: 8f7c21dc-60bf-8656-8fe0-3fdc5d9e4606\n" +
+        "- 대한민국 (GRAC): 12세 이용가 (내용정보: 폭력성, 확률형 아이템 / 인게임구매(확률형 아이템 포함))\n" +
+        "- 대만 (DGSC): 輔15級 / 15+ (暴力, 恐怖) | 홍콩 (IARC): 12+\n" +
+        "- 미국 (ESRB): Teen (T) (Violence, Blood) | 일본 (IARC): 12+ (Moderate Violence, Fear)\n" +
+        "과도한 게임 이용은 정상적인 일상생활에 지장을 줄 수 있습니다. 플레이 중 1시간마다 경과 시간과 주의 안내가 표시됩니다.",
       op_heading: "사업자 정보 확인",
       op_labels: ["운영사 / 앱", "패키지명", "대표자", "사업자등록번호", "사업장 주소", "개인정보 보호책임자", "고객센터"],
       ds_heading: "Google Play 데이터 보안 요약",
@@ -570,7 +588,7 @@
       card_delete_title: "Account & Data Deletion",
       card_delete_desc: "Dedicated web path to request permanent account and cloud data deletion even after uninstalling the app.",
       card_prob_title: "Photocard Drop Odds (%)",
-      card_prob_desc: "Separated Free Archive B (25 cards) and Paid Secret Archive A (37 cards, 50 Diamonds) uniform drop tables.",
+      card_prob_desc: "Separated Free Archive B (25 cards), Paid Secret Archive A (37 cards), Crow Scout odds, and Building 2 unlock terms.",
       open_btn: "Open Document",
       privacy_title: "Privacy Policy (US / Global)",
       privacy_lead: "Effective Version: {{terms_version}} | Operator: {{company_name}} | Package: {{package_name}}",
@@ -630,8 +648,25 @@
       prob_title: "Photocard Drop Odds Disclosure (%)",
       prob_lead: "Each run places 1 encounter in Upper Floors (62F-45F) and 1-2 in Lower Floors (34F-2F). Left slot draws from Free Archive B (0 Diamonds); right slot draws from Secret Archive A (50 Diamonds).",
       prob_rule_summary:
-        "Sampling Rule: Free Archive B (13 Upper / 12 Lower) and Paid Secret Archive A (19 Upper / 18 Lower) sample independently. Each slot prioritizes unowned cards in the current tier (N candidates, exact 100 / N% each).\n" +
-        "Only Secret Archive A (37 cards total) uses the 50-Diamond unlock.",
+        "Sampling Rule (Building 1): Free Archive B (13 Upper / 12 Lower) and Paid Secret Archive A (19 Upper / 18 Lower) sample independently. Each slot prioritizes unowned cards in the current tier (N candidates, exact 100 / N% each).\n" +
+        "Only Secret Archive A (37 cards total) uses the 50-Diamond unlock. See below for Crow Scout reward odds and Building 2 unlock rules.\n" +
+        "Includes optional in-game purchases with random items.",
+      crow_heading: "Crow Scout Reward Odds (Includes Paid Refresh / Rush / Slot Unlock)",
+      crow_table_head: ["Rank / Duration", "Rare Material", "Rare Gear", "Free Diamonds (10%)", "Notes"],
+      crow_rows: [
+        ["Rank C (1h)", "12%", "2%", "5x 8% / 10x 2%", "Base Great Success 15% (Reaper +3%)"],
+        ["Rank B (3h)", "18%", "4%", "5x 5% / 10x 5%", "Base Great Success 15% (Reaper +3%)"],
+        ["Rank A (8h)", "25%", "7%", "5x 2% / 10x 8%", "Companion drop bonuses apply as shown in the dispatch UI"]
+      ],
+      b2_prob_heading: "Building 2 Photocard Unlock Rule",
+      b2_prob_note: "Building 2 Secret Photocards unlock deterministically per floor for 50 Diamonds (not randomized, no duplicate charges).",
+      rating_heading: "Official Age Ratings & Content Info (IARC)",
+      rating_body:
+        "IARC Certificate ID: 8f7c21dc-60bf-8656-8fe0-3fdc5d9e4606\n" +
+        "- United States (ESRB): Teen (T) (Violence, Blood; In-Game Purchases (Includes Random Items))\n" +
+        "- South Korea (GRAC): 12+ (Violence, Random Items) | Japan (IARC): 12+ (Moderate Violence, Fear)\n" +
+        "- Taiwan (DGSC): 15+ / 輔15級 (Violence, Fear) | Hong Kong (IARC): 12+\n" +
+        "Please review store ratings and probability disclosures before making optional purchases.",
       op_heading: "Operator Information",
       op_labels: ["Company / App", "Package Name", "Representative", "Business Reg. No.", "Address", "Privacy Officer (CPO)", "Customer Support"],
       ds_heading: "Google Play Data Safety Summary",
@@ -657,7 +692,7 @@
       card_delete_title: "帳號與個人資料刪除申請",
       card_delete_desc: "即使已解除安裝應用程式，玩家仍可透過此公開網頁提交帳號與雲端資料刪除請求。",
       card_prob_title: "寫真卡抽取機率公告 (%)",
-      card_prob_desc: "公開免費紀錄 B (25款) 與付費機密紀錄 A (37款，50 鑽石) 分池機率計算方式。",
+      card_prob_desc: "公開免費紀錄 B (25款)、機密紀錄 A (37款)、烏鴉偵察獎勵機率與 2號大樓寫真卡解鎖方式。",
       open_btn: "閱讀完整條文",
       privacy_title: "隱私權保護政策",
       privacy_lead: "版本編號：{{terms_version}} | 營運商：{{company_name}} | 套件名稱：{{package_name}}",
@@ -713,8 +748,24 @@
       prob_title: "寫真卡抽取機率公告 (%)",
       prob_lead: "每次探索於上層 (62F-45F) 配置 1 處、下層 (34F-2F) 配置 1-2 處寫真卡遭遇點。左側抽取免費紀錄 B，右側抽取付費機密紀錄 A (50 鑽石)。",
       prob_rule_summary:
-        "抽取規則：免費紀錄 B (上層 13 款 / 下層 12 款) 與機密紀錄 A (上層 19 款 / 下層 18 款) 完全分池，各自優先於當前區間未持有卡片 (N 款) 中以 100 / N% 均等抽出 1 張。\n" +
-        "消耗 50 鑽石僅開啟右側機密紀錄 A。",
+        "抽取規則 (1號大樓)：免費紀錄 B (上層 13 款 / 下層 12 款) 與機密紀錄 A (上層 19 款 / 下層 18 款) 完全分池，各自優先於當前區間未持有卡片 (N 款) 中以 100 / N% 均等抽出 1 張。\n" +
+        "消耗 50 鑽石僅開啟右側機密紀錄 A。烏鴉偵察獎勵機率與 2號大樓解鎖方式請見下方說明。\n" +
+        "此為機會中獎商品，消費者購買或參與活動不代表即可獲得特定商品。",
+      crow_heading: "烏鴉偵察獎勵機率 (含付費重新整理、立即完成、擴充欄位)",
+      crow_table_head: ["等級 / 時間", "稀有材料", "稀有裝備", "免費鑽石 (10%)", "備註"],
+      crow_rows: [
+        ["C級 (1小時)", "12%", "2%", "5顆 8% / 10顆 2%", "基礎大成功 15% (死神 +3%)"],
+        ["B級 (3小時)", "18%", "4%", "5顆 5% / 10顆 5%", "基礎大成功 15% (死神 +3%)"],
+        ["A級 (8小時)", "25%", "7%", "5顆 2% / 10顆 8%", "各同行角色額外掉落加成依派遣畫面標示套用"]
+      ],
+      b2_prob_heading: "2號大樓寫真卡解鎖方式",
+      b2_prob_note: "2號大樓機密寫真卡為依樓層指定卡片消耗 50 鑽石確定解鎖，非隨機抽取 (不會重複扣款)。",
+      rating_heading: "官方遊戲分級與警語 (IARC)",
+      rating_body:
+        "IARC 認證 ID: 8f7c21dc-60bf-8656-8fe0-3fdc5d9e4606\n" +
+        "- 台灣 (DGSC / 遊戲軟體分級管理辦法): 輔導十五歲級 (輔15級 / 15+)，情節標示: 暴力、恐怖，互動要素: 遊戲內購買（含機會中獎商品）\n" +
+        "- 香港 (IARC): 12+ (中度暴力、恐怖) | 韓國 (GRAC): 12歲以上 | 美國 (ESRB): Teen (T) | 日本 (IARC): 12+\n" +
+        "請注意使用時間，避免沉迷。本遊戲部分內容或服務需另行付費。此為機會中獎商品，消費者購買或參與活動不代表即可獲得特定商品。",
       op_heading: "檢視營運商資訊",
       op_labels: ["營運商 / 遊戲名稱", "套件名稱", "代表人", "營業登記證號", "營業地址", "個資聯絡窗口", "客服聯絡"],
       ds_heading: "Google Play 資料安全性摘要",
@@ -740,7 +791,7 @@
       card_delete_title: "アカウント・データ削除申請",
       card_delete_desc: "アプリを削除済みの場合でも、本公開ページからアカウントおよびサーバーデータの削除を申請できます。",
       card_prob_title: "フォトカード提供割合 (%)",
-      card_prob_desc: "無料記録 B (25種) と有償シークレット記録 A (37種、50ダイヤ) の分離プール提供割合を公開しています。",
+      card_prob_desc: "無料記録 B (25種)・有償シークレット記録 A (37種)、カラス偵察の報酬確率、第2ビル解放仕様を公開しています。",
       open_btn: "詳細を見る",
       privacy_title: "プライバシーポリシー",
       privacy_lead: "規約バージョン: {{terms_version}} | 運営事業者: {{company_name}} | パッケージ: {{package_name}}",
@@ -811,8 +862,24 @@
       prob_title: "フォトカード提供割合表示 (%)",
       prob_lead: "探索ごとに上層(62F-45F)へ1か所、下層(34F-2F)へ1-2か所のフォトカード遭遇ポイントが配置されます。左スロットは無料記録 B、右スロットは有償シークレット記録 A (50ダイヤ) です。",
       prob_rule_summary:
-        "抽選仕様: 無料記録 B (上層 13種 / 下層 12種) と有償シークレット記録 A (上層 19種 / 下層 18種) は完全に分離されており、各区間の未所持カード(N種)を優先候補として 100 / N% の均等確率で抽選されます。\n" +
-        "50ダイヤを消費するのは右側のシークレット記録 A (全37種) のみです。",
+        "抽選仕様 (第1ビル): 無料記録 B (上層 13種 / 下層 12種) と有償シークレット記録 A (上層 19種 / 下層 18種) は完全に分離されており、各区間の未所持カード(N種)を優先候補として 100 / N% の均等確率で抽選されます。\n" +
+        "50ダイヤを消費するのは右側のシークレット記録 A (全37種) のみです。カラス偵察および第2ビルの仕様は下記をご参照ください。\n" +
+        "一部に有償のランダム型アイテム（提供割合表示対象）が含まれます。",
+      crow_heading: "カラス偵察 報酬確率 (有償更新・即時完了・枠拡張対象)",
+      crow_table_head: ["ランク / 時間", "レア素材", "レア装備", "無償ダイヤ (10%)", "備考"],
+      crow_rows: [
+        ["Cランク (1時間)", "12%", "2%", "5個 8% / 10個 2%", "大成功の基本確率 15% (リーパー +3%)"],
+        ["Bランク (3時間)", "18%", "4%", "5個 5% / 10個 5%", "大成功の基本確率 15% (リーパー +3%)"],
+        ["Aランク (8時間)", "25%", "7%", "5個 2% / 10個 8%", "同行キャラ別のドロップ補正は派遣画面の表示通り適用"]
+      ],
+      b2_prob_heading: "第2ビル フォトカード解放仕様",
+      b2_prob_note: "第2ビルのシークレットフォトカードは階層ごとの指定カードを50ダイヤで確定解放する方式であり、ランダム抽選ではありません(重複課金なし)。",
+      rating_heading: "公式年齢レーティング・コンテンツ案内 (IARC)",
+      rating_body:
+        "IARC 認証 ID: 8f7c21dc-60bf-8656-8fe0-3fdc5d9e4606\n" +
+        "- 日本 (IARC): 12+ (中程度の暴力、恐怖；ゲーム内購入（ランダム型アイテムを含む）)\n" +
+        "- 韓国 (GRAC): 12歳以上 | 台湾 (DGSC): 輔15級 (15+) | 香港 (IARC): 12+ | 米国 (ESRB): Teen (T)\n" +
+        "有償のランダム型アイテムについては提供割合表記をご確認のうえご利用ください。",
       op_heading: "事業者情報を表示",
       op_labels: ["事業者名 / アプリ", "パッケージ名", "代表責任者", "事業者登録番号", "所在地", "個人情報保護責任者", "お問い合わせ窓口"],
       ds_heading: "Google Play データセーフティ概要",
